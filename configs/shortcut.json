@@ -1,0 +1,55 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "border_only": 0.1,
+   "tag": "shortcut_border_f0"
+  },
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 1,
+   "lr": 0.00135,
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "border_only": 0.1,
+   "tag": "shortcut_border_f1"
+  },
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 2,
+   "lr": 0.00135,
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "border_only": 0.1,
+   "tag": "shortcut_border_f2"
+  },
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 3,
+   "lr": 0.00135,
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "border_only": 0.1,
+   "tag": "shortcut_border_f3"
+  },
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 4,
+   "lr": 0.00135,
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "border_only": 0.1,
+   "tag": "shortcut_border_f4"
+  }
+ ]
+}

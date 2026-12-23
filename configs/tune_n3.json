@@ -1,0 +1,43 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "fold": 0,
+   "lr": 5e-05,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k"
+   },
+   "repeat": 0,
+   "tag": "tune_N3_lr5e-05"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k"
+   },
+   "repeat": 0,
+   "tag": "tune_N3_lr0.00045"
+  }
+ ]
+}

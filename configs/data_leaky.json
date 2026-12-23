@@ -1,0 +1,8 @@
+{
+ "stage": "prepare",
+ "cache": 256,
+ "kernel_sources": [
+  "ahasanulhaquedidar/dermhiera-dedup"
+ ],
+ "leaky": true
+}

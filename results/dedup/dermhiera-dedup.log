@@ -1,0 +1,33 @@
+[{"stream_name":"stderr","time":33.625874895,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":44.000437218,"data":"05:09:22 features 0/17739\n"}
+,{"stream_name":"stdout","time":456.566483164,"data":"05:16:15 features 3200/17739\n"}
+,{"stream_name":"stdout","time":867.638864475,"data":"05:23:06 features 6400/17739\n"}
+,{"stream_name":"stdout","time":1277.715855856,"data":"05:29:56 features 9600/17739\n"}
+,{"stream_name":"stdout","time":1688.763857473,"data":"05:36:47 features 12800/17739\n"}
+,{"stream_name":"stdout","time":2100.224229553,"data":"05:43:39 features 16000/17739\n"}
+,{"stream_name":"stdout","time":2319.362398712,"data":"05:47:18 features done in 38.1 min\n"}
+,{"stream_name":"stdout","time":2325.43794143,"data":"05:47:24 287153 candidate pairs, 281948 with cosine \u003e= 0.6 (median sim 0.837)\n"}
+,{"stream_name":"stdout","time":2448.463405073,"data":"05:49:27 ORB on 17674 images done\n"}
+,{"stream_name":"stdout","time":2448.565030299,"data":"05:49:27 verified 0/281948\n"}
+,{"stream_name":"stdout","time":2619.966391238,"data":"05:52:18 verified 20000/281948\n"}
+,{"stream_name":"stdout","time":2790.251333562,"data":"05:55:09 verified 40000/281948\n"}
+,{"stream_name":"stdout","time":2961.373256901,"data":"05:58:00 verified 60000/281948\n"}
+,{"stream_name":"stdout","time":3136.541340927,"data":"06:00:55 verified 80000/281948\n"}
+,{"stream_name":"stdout","time":3315.408443208,"data":"06:03:54 verified 100000/281948\n"}
+,{"stream_name":"stdout","time":3486.499588893,"data":"06:06:45 verified 120000/281948\n"}
+,{"stream_name":"stdout","time":3656.723173712,"data":"06:09:35 verified 140000/281948\n"}
+,{"stream_name":"stdout","time":3832.606901907,"data":"06:12:31 verified 160000/281948\n"}
+,{"stream_name":"stdout","time":4004.926000817,"data":"06:15:23 verified 180000/281948\n"}
+,{"stream_name":"stdout","time":4172.997119152,"data":"06:18:11 verified 200000/281948\n"}
+,{"stream_name":"stdout","time":4342.430887821,"data":"06:21:01 verified 220000/281948\n"}
+,{"stream_name":"stdout","time":4525.253014571,"data":"06:24:04 verified 240000/281948\n"}
+,{"stream_name":"stdout","time":4693.787908636,"data":"06:26:52 verified 260000/281948\n"}
+,{"stream_name":"stdout","time":4857.116167869,"data":"06:29:36 verified 280000/281948\n"}
+,{"stream_name":"stdout","time":4873.811142576,"data":"06:29:52 dedup summary: {\"files_checked\": 17739, \"k\": 20, \"candidates\": 287153, \"verified_pairs\": 281948, \"companion_pairs_in_clean_set\": 950, \"companion_pairs_reconfirmed\": 688, \"new_links\": 86, \"new_links_cross_fold\": 71, \"new_links_cross_class\": 2, \"files_in_new_cross_fold_links\": 136, \"minutes\": 80.68135998249053}\n"}
+,{"stream_name":"stderr","time":4880.356651692,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4880.356693555,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4880.792643178,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4880.792684999,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4881.934893491,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4883.848269007,"data":"[NbConvertApp] Writing 493292 bytes to __results__.html\n"}
+]

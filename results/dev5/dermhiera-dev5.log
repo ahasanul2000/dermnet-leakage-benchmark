@@ -1,0 +1,105 @@
+[{"stream_name":"stdout","time":3.316305687,"data":"10:54:39 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":3.595918278,"data":"10:54:39 folds OK: 17739 files, 16811 groups, fold sizes [3546, 3563, 3579, 3528, 3523]\n"}
+,{"stream_name":"stdout","time":12.776141135,"data":"10:54:48 cache pre-read in 9s\n"}
+,{"stream_name":"stdout","time":21.062976401,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":21.063009832,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":21.063015067,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":21.069287114,"data":"10:54:56 6 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":25.128510244,"data":"10:55:00 [dev5_Z2_zoom_noaux_r0] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stdout","time":25.128592797,"data":"10:55:00 [dev5_Z1_zoom_r0] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":37.451544488,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.915980202,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":193.527232979,"data":"10:57:49 [dev5_Z1_zoom_r0] ep 00 loss 3.643 val-mF1 0.3207 87 img/s 153s\n"}
+,{"stream_name":"stdout","time":200.82074515,"data":"10:57:56 [dev5_Z2_zoom_noaux_r0] ep 00 loss 2.422 val-mF1 0.3168 83 img/s 161s\n"}
+,{"stream_name":"stdout","time":344.886107609,"data":"11:00:20 [dev5_Z1_zoom_r0] ep 01 loss 2.608 val-mF1 0.4129 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":360.765910478,"data":"11:00:36 [dev5_Z2_zoom_noaux_r0] ep 01 loss 1.730 val-mF1 0.4253 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":496.223707607,"data":"11:02:52 [dev5_Z1_zoom_r0] ep 02 loss 1.995 val-mF1 0.5180 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":519.845370549,"data":"11:03:15 [dev5_Z2_zoom_noaux_r0] ep 02 loss 1.316 val-mF1 0.4914 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":647.344676456,"data":"11:05:23 [dev5_Z1_zoom_r0] ep 03 loss 1.503 val-mF1 0.5313 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":679.212712473,"data":"11:05:55 [dev5_Z2_zoom_noaux_r0] ep 03 loss 0.991 val-mF1 0.5355 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":798.555609826,"data":"11:07:54 [dev5_Z1_zoom_r0] ep 04 loss 1.084 val-mF1 0.6061 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":838.525114404,"data":"11:08:34 [dev5_Z2_zoom_noaux_r0] ep 04 loss 0.718 val-mF1 0.5957 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":949.76509098,"data":"11:10:25 [dev5_Z1_zoom_r0] ep 05 loss 0.746 val-mF1 0.6358 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":997.989399126,"data":"11:11:13 [dev5_Z2_zoom_noaux_r0] ep 05 loss 0.481 val-mF1 0.6347 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1100.894023905,"data":"11:12:56 [dev5_Z1_zoom_r0] ep 06 loss 0.488 val-mF1 0.6437 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1157.38496976,"data":"11:13:53 [dev5_Z2_zoom_noaux_r0] ep 06 loss 0.312 val-mF1 0.6463 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1251.986091501,"data":"11:15:27 [dev5_Z1_zoom_r0] ep 07 loss 0.311 val-mF1 0.6705 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1316.64879348,"data":"11:16:32 [dev5_Z2_zoom_noaux_r0] ep 07 loss 0.197 val-mF1 0.6463 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1402.827373129,"data":"11:17:58 [dev5_Z1_zoom_r0] ep 08 loss 0.199 val-mF1 0.6673 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1475.515703868,"data":"11:19:11 [dev5_Z2_zoom_noaux_r0] ep 08 loss 0.118 val-mF1 0.6486 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1553.582457737,"data":"11:20:29 [dev5_Z1_zoom_r0] ep 09 loss 0.133 val-mF1 0.6828 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1634.406163539,"data":"11:21:50 [dev5_Z2_zoom_noaux_r0] ep 09 loss 0.078 val-mF1 0.6695 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1704.442894281,"data":"11:23:00 [dev5_Z1_zoom_r0] ep 10 loss 0.097 val-mF1 0.6904 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1793.442999074,"data":"11:24:29 [dev5_Z2_zoom_noaux_r0] ep 10 loss 0.058 val-mF1 0.6661 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1855.110382086,"data":"11:25:30 [dev5_Z1_zoom_r0] ep 11 loss 0.091 val-mF1 0.6886 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":1855.148156238,"data":"11:25:31 [dev5_Z1_zoom_r0] best inner-val macro-F1 0.6904 (30.3 min)\n"}
+,{"stream_name":"stdout","time":1864.32154039,"data":"11:25:40 [dev5_Z1_zoom_r1] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":1867.716792875,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1952.201440196,"data":"11:27:08 [dev5_Z2_zoom_noaux_r0] ep 11 loss 0.054 val-mF1 0.6683 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":1952.240899803,"data":"11:27:08 [dev5_Z2_zoom_noaux_r0] best inner-val macro-F1 0.6695 (31.9 min)\n"}
+,{"stream_name":"stdout","time":1956.748038113,"data":"11:27:12 [dev5_Z2_zoom_noaux_r1] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":1960.14370825,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2020.970861781,"data":"11:28:16 [dev5_Z1_zoom_r1] ep 00 loss 3.706 val-mF1 0.3153 87 img/s 153s\n"}
+,{"stream_name":"stdout","time":2121.790034753,"data":"11:29:57 [dev5_Z2_zoom_noaux_r1] ep 00 loss 2.457 val-mF1 0.3218 83 img/s 161s\n"}
+,{"stream_name":"stdout","time":2172.290721514,"data":"11:30:48 [dev5_Z1_zoom_r1] ep 01 loss 2.654 val-mF1 0.4309 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":2281.806212414,"data":"11:32:37 [dev5_Z2_zoom_noaux_r1] ep 01 loss 1.763 val-mF1 0.4320 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":2323.42096418,"data":"11:33:19 [dev5_Z1_zoom_r1] ep 02 loss 2.020 val-mF1 0.5208 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":2441.322800699,"data":"11:35:17 [dev5_Z2_zoom_noaux_r1] ep 02 loss 1.350 val-mF1 0.4936 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":2474.649522126,"data":"11:35:50 [dev5_Z1_zoom_r1] ep 03 loss 1.537 val-mF1 0.5547 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":2601.196078227,"data":"11:37:57 [dev5_Z2_zoom_noaux_r1] ep 03 loss 1.021 val-mF1 0.5505 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":2625.73337398,"data":"11:38:21 [dev5_Z1_zoom_r1] ep 04 loss 1.129 val-mF1 0.6067 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":2760.940702977,"data":"11:40:36 [dev5_Z2_zoom_noaux_r1] ep 04 loss 0.744 val-mF1 0.5761 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":2776.861093663,"data":"11:40:52 [dev5_Z1_zoom_r1] ep 05 loss 0.774 val-mF1 0.6455 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":2920.137802285,"data":"11:43:15 [dev5_Z2_zoom_noaux_r1] ep 05 loss 0.518 val-mF1 0.6404 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":2928.150854319,"data":"11:43:24 [dev5_Z1_zoom_r1] ep 06 loss 0.513 val-mF1 0.6450 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3079.142812096,"data":"11:45:55 [dev5_Z1_zoom_r1] ep 07 loss 0.327 val-mF1 0.6588 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3079.539261372,"data":"11:45:55 [dev5_Z2_zoom_noaux_r1] ep 06 loss 0.337 val-mF1 0.6224 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":3230.184447989,"data":"11:48:26 [dev5_Z1_zoom_r1] ep 08 loss 0.205 val-mF1 0.6818 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3238.759839192,"data":"11:48:34 [dev5_Z2_zoom_noaux_r1] ep 07 loss 0.216 val-mF1 0.6635 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":3381.246241351,"data":"11:50:57 [dev5_Z1_zoom_r1] ep 09 loss 0.137 val-mF1 0.6849 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3398.286542856,"data":"11:51:14 [dev5_Z2_zoom_noaux_r1] ep 08 loss 0.126 val-mF1 0.6692 83 img/s 159s\n"}
+,{"stream_name":"stdout","time":3532.156617161,"data":"11:53:28 [dev5_Z1_zoom_r1] ep 10 loss 0.107 val-mF1 0.6987 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3557.378400968,"data":"11:53:53 [dev5_Z2_zoom_noaux_r1] ep 09 loss 0.080 val-mF1 0.6819 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":3683.17095418,"data":"11:55:59 [dev5_Z1_zoom_r1] ep 11 loss 0.093 val-mF1 0.7018 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":3683.256610795,"data":"11:55:59 [dev5_Z1_zoom_r1] best inner-val macro-F1 0.7018 (30.2 min)\n"}
+,{"stream_name":"stdout","time":3687.74974762,"data":"11:56:03 [dev5_Z1_zoom_r2] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":3691.151323336,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3715.868733065,"data":"11:56:31 [dev5_Z2_zoom_noaux_r1] ep 10 loss 0.063 val-mF1 0.6919 84 img/s 158s\n"}
+,{"stream_name":"stdout","time":3844.174063517,"data":"11:58:40 [dev5_Z1_zoom_r2] ep 00 loss 3.628 val-mF1 0.3412 87 img/s 152s\n"}
+,{"stream_name":"stdout","time":3874.919407708,"data":"11:59:10 [dev5_Z2_zoom_noaux_r1] ep 11 loss 0.054 val-mF1 0.6893 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":3874.95639936,"data":"11:59:10 [dev5_Z2_zoom_noaux_r1] best inner-val macro-F1 0.6919 (31.9 min)\n"}
+,{"stream_name":"stdout","time":3879.344907951,"data":"11:59:15 [dev5_Z2_zoom_noaux_r2] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":3882.966730514,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3995.439638497,"data":"12:01:11 [dev5_Z1_zoom_r2] ep 01 loss 2.584 val-mF1 0.4486 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4044.83984971,"data":"12:02:00 [dev5_Z2_zoom_noaux_r2] ep 00 loss 2.409 val-mF1 0.3443 83 img/s 161s\n"}
+,{"stream_name":"stdout","time":4146.778763779,"data":"12:03:42 [dev5_Z1_zoom_r2] ep 02 loss 1.974 val-mF1 0.5019 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4204.575183633,"data":"12:04:40 [dev5_Z2_zoom_noaux_r2] ep 01 loss 1.719 val-mF1 0.4286 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":4297.82835744,"data":"12:06:13 [dev5_Z1_zoom_r2] ep 03 loss 1.498 val-mF1 0.5571 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4364.085905472,"data":"12:07:19 [dev5_Z2_zoom_noaux_r2] ep 02 loss 1.305 val-mF1 0.4868 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":4448.853053968,"data":"12:08:44 [dev5_Z1_zoom_r2] ep 04 loss 1.083 val-mF1 0.5952 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4523.724888099,"data":"12:09:59 [dev5_Z2_zoom_noaux_r2] ep 03 loss 0.989 val-mF1 0.5491 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":4600.0501103,"data":"12:11:15 [dev5_Z1_zoom_r2] ep 05 loss 0.760 val-mF1 0.6075 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4683.602674755,"data":"12:12:39 [dev5_Z2_zoom_noaux_r2] ep 04 loss 0.716 val-mF1 0.6007 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":4750.927948665,"data":"12:13:46 [dev5_Z1_zoom_r2] ep 06 loss 0.526 val-mF1 0.6321 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":4842.442817891,"data":"12:15:18 [dev5_Z2_zoom_noaux_r2] ep 05 loss 0.483 val-mF1 0.6064 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":4901.988384434,"data":"12:16:17 [dev5_Z1_zoom_r2] ep 07 loss 0.334 val-mF1 0.6613 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":5001.850576406,"data":"12:17:57 [dev5_Z2_zoom_noaux_r2] ep 06 loss 0.324 val-mF1 0.6338 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":5053.16276901,"data":"12:18:49 [dev5_Z1_zoom_r2] ep 08 loss 0.215 val-mF1 0.6760 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":5161.511078637,"data":"12:20:37 [dev5_Z2_zoom_noaux_r2] ep 07 loss 0.198 val-mF1 0.6777 83 img/s 160s\n"}
+,{"stream_name":"stdout","time":5204.184135534,"data":"12:21:20 [dev5_Z1_zoom_r2] ep 09 loss 0.140 val-mF1 0.6834 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":5320.578783844,"data":"12:23:16 [dev5_Z2_zoom_noaux_r2] ep 08 loss 0.121 val-mF1 0.6794 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":5355.098864785,"data":"12:23:50 [dev5_Z1_zoom_r2] ep 10 loss 0.108 val-mF1 0.6762 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":5479.686645005,"data":"12:25:55 [dev5_Z2_zoom_noaux_r2] ep 09 loss 0.079 val-mF1 0.6834 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":5506.066290924,"data":"12:26:21 [dev5_Z1_zoom_r2] ep 11 loss 0.097 val-mF1 0.6774 88 img/s 151s\n"}
+,{"stream_name":"stdout","time":5506.103790083,"data":"12:26:21 [dev5_Z1_zoom_r2] best inner-val macro-F1 0.6834 (30.2 min)\n"}
+,{"stream_name":"stdout","time":5638.554868455,"data":"12:28:34 [dev5_Z2_zoom_noaux_r2] ep 10 loss 0.058 val-mF1 0.6858 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":5797.350243629,"data":"12:31:13 [dev5_Z2_zoom_noaux_r2] ep 11 loss 0.052 val-mF1 0.6897 84 img/s 159s\n"}
+,{"stream_name":"stdout","time":5797.438959138,"data":"12:31:13 [dev5_Z2_zoom_noaux_r2] best inner-val macro-F1 0.6897 (31.9 min)\n"}
+,{"stream_name":"stdout","time":5798.999073039,"data":"12:31:14 all done in 96.3 min; failed: []\n"}
+,{"stream_name":"stderr","time":5801.959033299,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5801.959074022,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5802.243817244,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5802.243846301,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5803.110988471,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5804.524004395,"data":"[NbConvertApp] Writing 636365 bytes to __results__.html\n"}
+]

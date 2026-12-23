@@ -1,0 +1,57 @@
+[{"stream_name":"stdout","time":2.886755479,"data":"11:47:45 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":10.794174429,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":10.794203148,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.794257328,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.801154284999999,"data":"11:47:53 3 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":14.904729934,"data":"11:47:57 [tune_dermhiera_lr0.00015] train 12779 inner-val 1436 test 3524  lr 0.00015\n"}
+,{"stream_name":"stdout","time":14.905114082,"data":"11:47:57 [tune_dermhiera_lr5e-05] train 12779 inner-val 1436 test 3524  lr 5e-05\n"}
+,{"stream_name":"stderr","time":26.949729935,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":26.95338991,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":941.990523695,"data":"12:03:24 [tune_dermhiera_lr5e-05] ep 00 loss 4.812 val-mF1 0.1568 15 img/s 913s\n"}
+,{"stream_name":"stdout","time":941.990599003,"data":"12:03:24 [tune_dermhiera_lr0.00015] ep 00 loss 4.436 val-mF1 0.2283 15 img/s 913s\n"}
+,{"stream_name":"stdout","time":1020.288929728,"data":"12:04:42 [tune_dermhiera_lr0.00015] ep 01 loss 3.327 val-mF1 0.4036 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1020.740494507,"data":"12:04:43 [tune_dermhiera_lr5e-05] ep 01 loss 3.809 val-mF1 0.2446 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":1097.282600361,"data":"12:05:59 [tune_dermhiera_lr0.00015] ep 02 loss 2.764 val-mF1 0.4517 172 img/s 77s\n"}
+,{"stream_name":"stdout","time":1099.409738172,"data":"12:06:01 [tune_dermhiera_lr5e-05] ep 02 loss 3.361 val-mF1 0.3398 169 img/s 78s\n"}
+,{"stream_name":"stdout","time":1174.13270404,"data":"12:07:16 [tune_dermhiera_lr0.00015] ep 03 loss 2.281 val-mF1 0.5006 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1178.079422751,"data":"12:07:20 [tune_dermhiera_lr5e-05] ep 03 loss 3.051 val-mF1 0.3966 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":1250.346417788,"data":"12:08:32 [tune_dermhiera_lr0.00015] ep 04 loss 1.861 val-mF1 0.5469 174 img/s 76s\n"}
+,{"stream_name":"stdout","time":1256.01595467,"data":"12:08:38 [tune_dermhiera_lr5e-05] ep 04 loss 2.801 val-mF1 0.4368 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1326.843423963,"data":"12:09:49 [tune_dermhiera_lr0.00015] ep 05 loss 1.485 val-mF1 0.5651 173 img/s 76s\n"}
+,{"stream_name":"stdout","time":1334.580439706,"data":"12:09:57 [tune_dermhiera_lr5e-05] ep 05 loss 2.574 val-mF1 0.4550 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":1403.691537934,"data":"12:11:06 [tune_dermhiera_lr0.00015] ep 06 loss 1.176 val-mF1 0.5864 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1413.350059462,"data":"12:11:15 [tune_dermhiera_lr5e-05] ep 06 loss 2.394 val-mF1 0.4716 168 img/s 79s\n"}
+,{"stream_name":"stdout","time":1480.521866876,"data":"12:12:23 [tune_dermhiera_lr0.00015] ep 07 loss 0.946 val-mF1 0.5981 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1491.802517662,"data":"12:12:34 [tune_dermhiera_lr5e-05] ep 07 loss 2.258 val-mF1 0.4846 169 img/s 78s\n"}
+,{"stream_name":"stdout","time":1556.987105594,"data":"12:13:39 [tune_dermhiera_lr0.00015] ep 08 loss 0.777 val-mF1 0.6060 173 img/s 76s\n"}
+,{"stream_name":"stdout","time":1569.818842402,"data":"12:13:52 [tune_dermhiera_lr5e-05] ep 08 loss 2.140 val-mF1 0.4916 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1633.582356618,"data":"12:14:56 [tune_dermhiera_lr0.00015] ep 09 loss 0.669 val-mF1 0.6132 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1647.768188674,"data":"12:15:10 [tune_dermhiera_lr5e-05] ep 09 loss 2.072 val-mF1 0.4900 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1710.403672913,"data":"12:16:12 [tune_dermhiera_lr0.00015] ep 10 loss 0.602 val-mF1 0.6148 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1725.838500093,"data":"12:16:28 [tune_dermhiera_lr5e-05] ep 10 loss 2.024 val-mF1 0.4920 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1787.143483688,"data":"12:17:29 [tune_dermhiera_lr0.00015] ep 11 loss 0.586 val-mF1 0.6145 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1787.185954375,"data":"12:17:29 [tune_dermhiera_lr0.00015] best inner-val macro-F1 0.6148 (29.3 min)\n"}
+,{"stream_name":"stdout","time":1795.86384564,"data":"12:17:38 [tune_dermhiera_lr0.00045] train 12779 inner-val 1436 test 3524  lr 0.00045\n"}
+,{"stream_name":"stdout","time":1804.102951855,"data":"12:17:46 [tune_dermhiera_lr5e-05] ep 11 loss 2.027 val-mF1 0.4953 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":1804.198924683,"data":"12:17:46 [tune_dermhiera_lr5e-05] best inner-val macro-F1 0.4953 (29.6 min)\n"}
+,{"stream_name":"stdout","time":1881.017115743,"data":"12:19:03 [tune_dermhiera_lr0.00045] ep 00 loss 4.110 val-mF1 0.3131 162 img/s 82s\n"}
+,{"stream_name":"stdout","time":1957.898797793,"data":"12:20:20 [tune_dermhiera_lr0.00045] ep 01 loss 3.145 val-mF1 0.4315 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2034.335975599,"data":"12:21:36 [tune_dermhiera_lr0.00045] ep 02 loss 2.598 val-mF1 0.4929 174 img/s 76s\n"}
+,{"stream_name":"stdout","time":2111.052457438,"data":"12:22:53 [tune_dermhiera_lr0.00045] ep 03 loss 2.108 val-mF1 0.5552 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2187.633668635,"data":"12:24:10 [tune_dermhiera_lr0.00045] ep 04 loss 1.620 val-mF1 0.5682 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2263.950493117,"data":"12:25:26 [tune_dermhiera_lr0.00045] ep 05 loss 1.224 val-mF1 0.6132 174 img/s 76s\n"}
+,{"stream_name":"stdout","time":2340.628401748,"data":"12:26:43 [tune_dermhiera_lr0.00045] ep 06 loss 0.869 val-mF1 0.6309 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2417.254217449,"data":"12:27:59 [tune_dermhiera_lr0.00045] ep 07 loss 0.614 val-mF1 0.6423 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2493.554785881,"data":"12:29:16 [tune_dermhiera_lr0.00045] ep 08 loss 0.456 val-mF1 0.6621 174 img/s 76s\n"}
+,{"stream_name":"stdout","time":2569.736638053,"data":"12:30:32 [tune_dermhiera_lr0.00045] ep 09 loss 0.361 val-mF1 0.6598 174 img/s 76s\n"}
+,{"stream_name":"stdout","time":2646.294367392,"data":"12:31:48 [tune_dermhiera_lr0.00045] ep 10 loss 0.324 val-mF1 0.6630 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2722.942884902,"data":"12:33:05 [tune_dermhiera_lr0.00045] ep 11 loss 0.312 val-mF1 0.6599 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":2722.985723812,"data":"12:33:05 [tune_dermhiera_lr0.00045] best inner-val macro-F1 0.6630 (15.4 min)\n"}
+,{"stream_name":"stdout","time":2724.474395698,"data":"12:33:07 all done in 45.2 min; failed: []\n"}
+,{"stream_name":"stderr","time":2727.358914452,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2727.358945718,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2727.645596245,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2727.645630498,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2728.546752489,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2729.811212961,"data":"[NbConvertApp] Writing 448177 bytes to __results__.html\n"}
+]

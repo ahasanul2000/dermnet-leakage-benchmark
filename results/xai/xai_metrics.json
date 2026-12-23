@@ -1,0 +1,109 @@
+{
+ "swint": {
+  "gradcam": {
+   "deletion_auc": 0.3572783525061348,
+   "insertion_auc": 0.675519396915384,
+   "deletion_sd": 0.2619072567846191,
+   "insertion_sd": 0.23461877162877287
+  },
+  "gradcampp": {
+   "deletion_auc": 0.364561859941434,
+   "insertion_auc": 0.6702853273235909,
+   "deletion_sd": 0.2616877667740597,
+   "insertion_sd": 0.23848161595397302
+  },
+  "ig": {
+   "deletion_auc": 0.3300090557895601,
+   "insertion_auc": 0.601186598205696,
+   "deletion_sd": 0.2580665542218418,
+   "insertion_sd": 0.2616720014018747
+  },
+  "random": {
+   "deletion_auc": 0.44389550059061983,
+   "insertion_auc": 0.4451932180389438,
+   "deletion_sd": 0.2502993867053078,
+   "insertion_sd": 0.25278048750455107
+  },
+  "_accuracy_on_sample": 0.6869565217391305,
+  "_sanity_spearman": {
+   "gradcam_top": 0.0012313792673438262,
+   "ig_top": 0.8340663817893726,
+   "gradcam_full": 0.021980547131198007,
+   "ig_full": 0.6103835011527935
+  }
+ },
+ "convnext": {
+  "gradcam": {
+   "deletion_auc": 0.31299097332900955,
+   "insertion_auc": 0.6910288945650277,
+   "deletion_sd": 0.26479126160992056,
+   "insertion_sd": 0.24719567020755379
+  },
+  "gradcampp": {
+   "deletion_auc": 0.32992484452729315,
+   "insertion_auc": 0.6786753525309589,
+   "deletion_sd": 0.27228137404273606,
+   "insertion_sd": 0.24760576409936458
+  },
+  "ig": {
+   "deletion_auc": 0.28614953087804756,
+   "insertion_auc": 0.6392960010136923,
+   "deletion_sd": 0.24030658512748346,
+   "insertion_sd": 0.2496672664614882
+  },
+  "random": {
+   "deletion_auc": 0.4338417826179901,
+   "insertion_auc": 0.422918018931523,
+   "deletion_sd": 0.2596876831198705,
+   "insertion_sd": 0.2552581968731362
+  },
+  "_accuracy_on_sample": 0.7152173913043478,
+  "_sanity_spearman": {
+   "gradcam_top": 0.036337396006718224,
+   "ig_top": 0.902993926265558,
+   "gradcam_full": 0.0865406424161062,
+   "ig_full": 0.7521649372270707
+  }
+ },
+ "dermhiera": {
+  "gradcam": {
+   "deletion_auc": 0.3318578445048922,
+   "insertion_auc": 0.6508664240210277,
+   "deletion_sd": 0.2432195579857831,
+   "insertion_sd": 0.24638401555695014
+  },
+  "gradcampp": {
+   "deletion_auc": 0.3396196525564174,
+   "insertion_auc": 0.6453179853644384,
+   "deletion_sd": 0.2465788768107722,
+   "insertion_sd": 0.24850945989084314
+  },
+  "ig": {
+   "deletion_auc": 0.32079335059970615,
+   "insertion_auc": 0.5873012688253885,
+   "deletion_sd": 0.2531944842475515,
+   "insertion_sd": 0.2566254811078524
+  },
+  "random": {
+   "deletion_auc": 0.43190993006624606,
+   "insertion_auc": 0.4346467728645581,
+   "deletion_sd": 0.26345465565340365,
+   "insertion_sd": 0.25615165963623115
+  },
+  "hla": {
+   "deletion_auc": 0.6090887425143434,
+   "insertion_auc": 0.38291561057912593,
+   "deletion_sd": 0.2590862409755481,
+   "insertion_sd": 0.26517623488048503
+  },
+  "_accuracy_on_sample": 0.6934782608695652,
+  "_sanity_spearman": {
+   "gradcam_top": -0.03584369497452962,
+   "ig_top": 0.8322238586569009,
+   "hla_top": -0.254569645919735,
+   "gradcam_full": -0.012218198022573498,
+   "ig_full": 0.6198973725142682,
+   "hla_full": -0.6167353867875682
+  }
+ }
+}

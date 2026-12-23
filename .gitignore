@@ -1,0 +1,34 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+docs/node_modules/
+out_local/
+# generated Kaggle kernel folders (rebuilt by tools/launch.py from src/ + configs/)
+kaggle/
+# model weights and large binaries (kept locally / on Kaggle, not in git)
+*.pt
+*.npz
+cache.npy
+# files that contain DermNet images (CC BY-NC-ND 4.0, not ours to redistribute)
+results/xai/xai_montage.png
+results/dedup/dedup_new_links_weakest40.jpg
+# third-party companion dataset: download it from Kaggle (see README)
+data/companion/
+# LaTeX build products
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.bbl
+# local secrets, never commit
+kaggle.json
+.env
+
+# manuscript and proposal are kept out of the code repository
+paper/
+tools/paper_*.py
+docs/proposal_build.js
+docs/package.json
+docs/package-lock.json

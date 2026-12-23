@@ -1,0 +1,162 @@
+[{"stream_name":"stdout","time":2.549855771,"data":"10:23:48 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":2.829649494,"data":"10:23:49 folds OK: 17739 files, 16811 groups, fold sizes [3546, 3563, 3579, 3528, 3523]\n"}
+,{"stream_name":"stdout","time":11.995811121,"data":"10:23:58 cache pre-read in 9s\n"}
+,{"stream_name":"stdout","time":18.097980421,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":18.09801299,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":18.098017633,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":18.104756123,"data":"10:24:04 5 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":21.648381875,"data":"10:24:08 [shortcut_border_f0] train 12777 inner-val 1416 test 3546  lr 0.00135\n"}
+,{"stream_name":"stdout","time":21.648453789,"data":"10:24:08 [shortcut_border_f1] train 12749 inner-val 1427 test 3563  lr 0.00135\n"}
+,{"stream_name":"stderr","time":32.017084672,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":32.01795862,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.624877924,"data":"/kaggle/src/script.py:637: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":39.624919352,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stderr","time":39.624925358,"data":"/kaggle/src/script.py:637: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":39.624931083999996,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":57.077759666,"data":"10:24:43 [shortcut_border_f0] ep 00 loss 2.726 val-mF1 0.1681 564 img/s 24s\n"}
+,{"stream_name":"stdout","time":57.206646558,"data":"10:24:43 [shortcut_border_f1] ep 00 loss 2.750 val-mF1 0.1380 559 img/s 24s\n"}
+,{"stream_name":"stdout","time":73.762141575,"data":"10:25:00 [shortcut_border_f0] ep 01 loss 2.341 val-mF1 0.1846 795 img/s 17s\n"}
+,{"stream_name":"stdout","time":74.127549172,"data":"10:25:00 [shortcut_border_f1] ep 01 loss 2.360 val-mF1 0.1470 783 img/s 17s\n"}
+,{"stream_name":"stdout","time":90.658378032,"data":"10:25:17 [shortcut_border_f0] ep 02 loss 2.152 val-mF1 0.1830 785 img/s 17s\n"}
+,{"stream_name":"stdout","time":91.565007907,"data":"10:25:18 [shortcut_border_f1] ep 02 loss 2.152 val-mF1 0.1867 759 img/s 17s\n"}
+,{"stream_name":"stdout","time":107.849107684,"data":"10:25:34 [shortcut_border_f0] ep 03 loss 1.857 val-mF1 0.2007 770 img/s 17s\n"}
+,{"stream_name":"stdout","time":109.832403067,"data":"10:25:36 [shortcut_border_f1] ep 03 loss 1.861 val-mF1 0.2605 724 img/s 18s\n"}
+,{"stream_name":"stdout","time":125.038972354,"data":"10:25:51 [shortcut_border_f0] ep 04 loss 1.554 val-mF1 0.2528 771 img/s 17s\n"}
+,{"stream_name":"stdout","time":127.74286346,"data":"10:25:54 [shortcut_border_f1] ep 04 loss 1.589 val-mF1 0.2747 738 img/s 18s\n"}
+,{"stream_name":"stdout","time":142.018101451,"data":"10:26:08 [shortcut_border_f0] ep 05 loss 1.277 val-mF1 0.2431 781 img/s 17s\n"}
+,{"stream_name":"stdout","time":145.182403492,"data":"10:26:11 [shortcut_border_f1] ep 05 loss 1.274 val-mF1 0.2740 758 img/s 17s\n"}
+,{"stream_name":"stdout","time":158.905367072,"data":"10:26:25 [shortcut_border_f0] ep 06 loss 0.951 val-mF1 0.2681 784 img/s 17s\n"}
+,{"stream_name":"stdout","time":162.552154792,"data":"10:26:28 [shortcut_border_f1] ep 06 loss 0.950 val-mF1 0.2428 761 img/s 17s\n"}
+,{"stream_name":"stdout","time":176.106693415,"data":"10:26:42 [shortcut_border_f0] ep 07 loss 0.635 val-mF1 0.2477 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":180.115885373,"data":"10:26:46 [shortcut_border_f1] ep 07 loss 0.634 val-mF1 0.2502 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":193.196883465,"data":"10:26:59 [shortcut_border_f0] ep 08 loss 0.464 val-mF1 0.2529 775 img/s 17s\n"}
+,{"stream_name":"stdout","time":198.041861561,"data":"10:27:04 [shortcut_border_f1] ep 08 loss 0.439 val-mF1 0.2772 736 img/s 18s\n"}
+,{"stream_name":"stdout","time":210.282972275,"data":"10:27:16 [shortcut_border_f0] ep 09 loss 0.278 val-mF1 0.2897 775 img/s 17s\n"}
+,{"stream_name":"stdout","time":215.712449849,"data":"10:27:22 [shortcut_border_f1] ep 09 loss 0.281 val-mF1 0.2491 748 img/s 18s\n"}
+,{"stream_name":"stdout","time":227.377650524,"data":"10:27:33 [shortcut_border_f0] ep 10 loss 0.183 val-mF1 0.2204 775 img/s 17s\n"}
+,{"stream_name":"stdout","time":233.304081036,"data":"10:27:39 [shortcut_border_f1] ep 10 loss 0.189 val-mF1 0.2813 751 img/s 18s\n"}
+,{"stream_name":"stdout","time":244.368176892,"data":"10:27:50 [shortcut_border_f0] ep 11 loss 0.126 val-mF1 0.3090 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":250.871630175,"data":"10:27:57 [shortcut_border_f1] ep 11 loss 0.140 val-mF1 0.3174 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":261.372115782,"data":"10:28:07 [shortcut_border_f0] ep 12 loss 0.074 val-mF1 0.3137 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":268.428788996,"data":"10:28:14 [shortcut_border_f1] ep 12 loss 0.064 val-mF1 0.3272 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":278.403010949,"data":"10:28:24 [shortcut_border_f0] ep 13 loss 0.036 val-mF1 0.3340 778 img/s 17s\n"}
+,{"stream_name":"stdout","time":286.014322014,"data":"10:28:32 [shortcut_border_f1] ep 13 loss 0.041 val-mF1 0.3344 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":295.395509799,"data":"10:28:41 [shortcut_border_f0] ep 14 loss 0.013 val-mF1 0.3532 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":303.564221874,"data":"10:28:50 [shortcut_border_f1] ep 14 loss 0.015 val-mF1 0.3544 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":312.426900756,"data":"10:28:58 [shortcut_border_f0] ep 15 loss 0.005 val-mF1 0.3659 778 img/s 17s\n"}
+,{"stream_name":"stdout","time":321.11868124,"data":"10:29:07 [shortcut_border_f1] ep 15 loss 0.005 val-mF1 0.3634 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":329.415970127,"data":"10:29:15 [shortcut_border_f0] ep 16 loss 0.002 val-mF1 0.3600 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":338.59863191,"data":"10:29:25 [shortcut_border_f1] ep 16 loss 0.002 val-mF1 0.3623 757 img/s 17s\n"}
+,{"stream_name":"stdout","time":346.324927194,"data":"10:29:32 [shortcut_border_f0] ep 17 loss 0.001 val-mF1 0.3711 783 img/s 17s\n"}
+,{"stream_name":"stdout","time":356.021571876,"data":"10:29:42 [shortcut_border_f1] ep 17 loss 0.002 val-mF1 0.3576 758 img/s 17s\n"}
+,{"stream_name":"stdout","time":363.238368104,"data":"10:29:49 [shortcut_border_f0] ep 18 loss 0.001 val-mF1 0.3658 784 img/s 17s\n"}
+,{"stream_name":"stdout","time":373.438813836,"data":"10:29:59 [shortcut_border_f1] ep 18 loss 0.001 val-mF1 0.3583 758 img/s 17s\n"}
+,{"stream_name":"stdout","time":380.136531734,"data":"10:30:06 [shortcut_border_f0] ep 19 loss 0.001 val-mF1 0.3645 783 img/s 17s\n"}
+,{"stream_name":"stdout","time":390.909085899,"data":"10:30:17 [shortcut_border_f1] ep 19 loss 0.001 val-mF1 0.3615 756 img/s 17s\n"}
+,{"stream_name":"stdout","time":397.069046522,"data":"10:30:23 [shortcut_border_f0] ep 20 loss 0.001 val-mF1 0.3645 782 img/s 17s\n"}
+,{"stream_name":"stdout","time":408.426148714,"data":"10:30:34 [shortcut_border_f1] ep 20 loss 0.001 val-mF1 0.3601 754 img/s 18s\n"}
+,{"stream_name":"stdout","time":414.06782482,"data":"10:30:40 [shortcut_border_f0] ep 21 loss 0.001 val-mF1 0.3610 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":425.988501037,"data":"10:30:52 [shortcut_border_f1] ep 21 loss 0.001 val-mF1 0.3556 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":425.9885485,"data":"10:30:52 [shortcut_border_f1] early stop at epoch 21\n"}
+,{"stream_name":"stdout","time":427.83949687,"data":"10:30:54 [shortcut_border_f1] TEST acc 0.4115 bal-acc 0.3588 macro-F1 0.3613 AUC 0.8435 (6.6 min)\n"}
+,{"stream_name":"stdout","time":431.117853152,"data":"10:30:57 [shortcut_border_f0] ep 22 loss 0.001 val-mF1 0.3695 777 img/s 17s\n"}
+,{"stream_name":"stdout","time":436.201794729,"data":"10:31:02 [shortcut_border_f2] train 12742 inner-val 1418 test 3579  lr 0.00135\n"}
+,{"stream_name":"stderr","time":439.59714929,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":441.9047492,"data":"/kaggle/src/script.py:637: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":441.904785409,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":448.124864175,"data":"10:31:14 [shortcut_border_f0] ep 23 loss 0.001 val-mF1 0.3735 778 img/s 17s\n"}
+,{"stream_name":"stdout","time":459.423079164,"data":"10:31:25 [shortcut_border_f2] ep 00 loss 2.746 val-mF1 0.1362 681 img/s 20s\n"}
+,{"stream_name":"stdout","time":465.135488754,"data":"10:31:31 [shortcut_border_f0] ep 24 loss 0.001 val-mF1 0.3720 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":466.953593092,"data":"10:31:33 [shortcut_border_f0] TEST acc 0.4126 bal-acc 0.3638 macro-F1 0.3662 AUC 0.8508 (7.2 min)\n"}
+,{"stream_name":"stdout","time":471.738840078,"data":"10:31:38 [shortcut_border_f3] train 12790 inner-val 1421 test 3528  lr 0.00135\n"}
+,{"stream_name":"stderr","time":474.737861943,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":476.650196314,"data":"10:31:43 [shortcut_border_f2] ep 01 loss 2.343 val-mF1 0.1186 768 img/s 17s\n"}
+,{"stream_name":"stderr","time":476.922244774,"data":"/kaggle/src/script.py:637: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":476.923086213,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":494.087446559,"data":"10:32:00 [shortcut_border_f2] ep 02 loss 2.152 val-mF1 0.2115 758 img/s 17s\n"}
+,{"stream_name":"stdout","time":494.217835414,"data":"10:32:00 [shortcut_border_f3] ep 00 loss 2.736 val-mF1 0.1497 693 img/s 19s\n"}
+,{"stream_name":"stdout","time":511.477511259,"data":"10:32:17 [shortcut_border_f3] ep 01 loss 2.338 val-mF1 0.1461 769 img/s 17s\n"}
+,{"stream_name":"stdout","time":512.218925578,"data":"10:32:18 [shortcut_border_f2] ep 03 loss 1.883 val-mF1 0.2629 729 img/s 18s\n"}
+,{"stream_name":"stdout","time":528.644238507,"data":"10:32:35 [shortcut_border_f3] ep 02 loss 2.145 val-mF1 0.2036 772 img/s 17s\n"}
+,{"stream_name":"stdout","time":530.17982224,"data":"10:32:36 [shortcut_border_f2] ep 04 loss 1.616 val-mF1 0.2044 736 img/s 18s\n"}
+,{"stream_name":"stdout","time":545.739125008,"data":"10:32:52 [shortcut_border_f3] ep 03 loss 1.867 val-mF1 0.2039 776 img/s 17s\n"}
+,{"stream_name":"stdout","time":547.762120767,"data":"10:32:54 [shortcut_border_f2] ep 05 loss 1.304 val-mF1 0.2329 751 img/s 18s\n"}
+,{"stream_name":"stdout","time":562.762807087,"data":"10:33:09 [shortcut_border_f3] ep 04 loss 1.612 val-mF1 0.2324 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":565.196771478,"data":"10:33:11 [shortcut_border_f2] ep 06 loss 0.984 val-mF1 0.2302 757 img/s 17s\n"}
+,{"stream_name":"stdout","time":579.749805559,"data":"10:33:26 [shortcut_border_f3] ep 05 loss 1.303 val-mF1 0.1931 781 img/s 17s\n"}
+,{"stream_name":"stdout","time":582.726566882,"data":"10:33:29 [shortcut_border_f2] ep 07 loss 0.659 val-mF1 0.2713 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":596.79950575,"data":"10:33:43 [shortcut_border_f3] ep 06 loss 0.967 val-mF1 0.2514 777 img/s 17s\n"}
+,{"stream_name":"stdout","time":600.374019806,"data":"10:33:46 [shortcut_border_f2] ep 08 loss 0.453 val-mF1 0.1954 749 img/s 18s\n"}
+,{"stream_name":"stdout","time":613.886023231,"data":"10:34:00 [shortcut_border_f3] ep 07 loss 0.669 val-mF1 0.2265 777 img/s 17s\n"}
+,{"stream_name":"stdout","time":618.047831573,"data":"10:34:04 [shortcut_border_f2] ep 09 loss 0.318 val-mF1 0.2960 747 img/s 18s\n"}
+,{"stream_name":"stdout","time":630.944940781,"data":"10:34:17 [shortcut_border_f3] ep 08 loss 0.452 val-mF1 0.2245 777 img/s 17s\n"}
+,{"stream_name":"stdout","time":635.646491543,"data":"10:34:22 [shortcut_border_f2] ep 10 loss 0.190 val-mF1 0.2533 751 img/s 18s\n"}
+,{"stream_name":"stdout","time":647.933606258,"data":"10:34:34 [shortcut_border_f3] ep 09 loss 0.285 val-mF1 0.3030 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":653.200716259,"data":"10:34:39 [shortcut_border_f2] ep 11 loss 0.098 val-mF1 0.2603 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":664.922668312,"data":"10:34:51 [shortcut_border_f3] ep 10 loss 0.196 val-mF1 0.2734 781 img/s 17s\n"}
+,{"stream_name":"stdout","time":670.727211671,"data":"10:34:57 [shortcut_border_f2] ep 12 loss 0.052 val-mF1 0.3039 754 img/s 18s\n"}
+,{"stream_name":"stdout","time":681.90301725,"data":"10:35:08 [shortcut_border_f3] ep 11 loss 0.126 val-mF1 0.3030 781 img/s 17s\n"}
+,{"stream_name":"stdout","time":688.277617177,"data":"10:35:14 [shortcut_border_f2] ep 13 loss 0.040 val-mF1 0.3431 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":698.942186247,"data":"10:35:25 [shortcut_border_f3] ep 12 loss 0.074 val-mF1 0.3041 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":705.819566904,"data":"10:35:32 [shortcut_border_f2] ep 14 loss 0.014 val-mF1 0.3474 754 img/s 18s\n"}
+,{"stream_name":"stdout","time":715.976547899,"data":"10:35:42 [shortcut_border_f3] ep 13 loss 0.041 val-mF1 0.3139 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":723.370187716,"data":"10:35:49 [shortcut_border_f2] ep 15 loss 0.007 val-mF1 0.3585 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":732.987798753,"data":"10:35:59 [shortcut_border_f3] ep 14 loss 0.017 val-mF1 0.3095 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":740.944656586,"data":"10:36:07 [shortcut_border_f2] ep 16 loss 0.003 val-mF1 0.3527 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":749.982265267,"data":"10:36:16 [shortcut_border_f3] ep 15 loss 0.008 val-mF1 0.3203 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":758.490259735,"data":"10:36:24 [shortcut_border_f2] ep 17 loss 0.002 val-mF1 0.3659 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":766.977774192,"data":"10:36:33 [shortcut_border_f3] ep 16 loss 0.003 val-mF1 0.3365 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":776.033006695,"data":"10:36:42 [shortcut_border_f2] ep 18 loss 0.001 val-mF1 0.3591 754 img/s 18s\n"}
+,{"stream_name":"stdout","time":783.993055324,"data":"10:36:50 [shortcut_border_f3] ep 17 loss 0.002 val-mF1 0.3363 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":793.568960695,"data":"10:37:00 [shortcut_border_f2] ep 19 loss 0.001 val-mF1 0.3668 753 img/s 18s\n"}
+,{"stream_name":"stdout","time":800.997393506,"data":"10:37:07 [shortcut_border_f3] ep 18 loss 0.001 val-mF1 0.3362 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":811.151612753,"data":"10:37:17 [shortcut_border_f2] ep 20 loss 0.001 val-mF1 0.3648 752 img/s 18s\n"}
+,{"stream_name":"stdout","time":818.051928227,"data":"10:37:24 [shortcut_border_f3] ep 19 loss 0.001 val-mF1 0.3350 777 img/s 17s\n"}
+,{"stream_name":"stdout","time":828.789981255,"data":"10:37:35 [shortcut_border_f2] ep 21 loss 0.001 val-mF1 0.3665 748 img/s 18s\n"}
+,{"stream_name":"stdout","time":835.075034133,"data":"10:37:41 [shortcut_border_f3] ep 20 loss 0.001 val-mF1 0.3358 778 img/s 17s\n"}
+,{"stream_name":"stdout","time":846.402136916,"data":"10:37:52 [shortcut_border_f2] ep 22 loss 0.001 val-mF1 0.3635 749 img/s 18s\n"}
+,{"stream_name":"stdout","time":852.096201563,"data":"10:37:58 [shortcut_border_f3] ep 21 loss 0.001 val-mF1 0.3344 778 img/s 17s\n"}
+,{"stream_name":"stdout","time":863.983858277,"data":"10:38:10 [shortcut_border_f2] ep 23 loss 0.001 val-mF1 0.3737 751 img/s 18s\n"}
+,{"stream_name":"stdout","time":869.102256283,"data":"10:38:15 [shortcut_border_f3] ep 22 loss 0.001 val-mF1 0.3353 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":869.102301433,"data":"10:38:15 [shortcut_border_f3] early stop at epoch 22\n"}
+,{"stream_name":"stdout","time":870.921662625,"data":"10:38:17 [shortcut_border_f3] TEST acc 0.4090 bal-acc 0.3655 macro-F1 0.3622 AUC 0.8434 (6.6 min)\n"}
+,{"stream_name":"stdout","time":875.629131009,"data":"10:38:22 [shortcut_border_f4] train 12792 inner-val 1424 test 3523  lr 0.00135\n"}
+,{"stream_name":"stderr","time":878.87037274,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":881.195833727,"data":"/kaggle/src/script.py:637: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":881.195897297,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":881.621136692,"data":"10:38:28 [shortcut_border_f2] ep 24 loss 0.001 val-mF1 0.3680 750 img/s 18s\n"}
+,{"stream_name":"stdout","time":883.492812845,"data":"10:38:29 [shortcut_border_f2] TEST acc 0.4239 bal-acc 0.3716 macro-F1 0.3748 AUC 0.8541 (7.4 min)\n"}
+,{"stream_name":"stdout","time":898.315960081,"data":"10:38:44 [shortcut_border_f4] ep 00 loss 2.742 val-mF1 0.1695 693 img/s 19s\n"}
+,{"stream_name":"stdout","time":915.327063,"data":"10:39:01 [shortcut_border_f4] ep 01 loss 2.324 val-mF1 0.1366 780 img/s 17s\n"}
+,{"stream_name":"stdout","time":932.33623631,"data":"10:39:18 [shortcut_border_f4] ep 02 loss 2.152 val-mF1 0.2379 779 img/s 17s\n"}
+,{"stream_name":"stdout","time":949.221754697,"data":"10:39:35 [shortcut_border_f4] ep 03 loss 1.871 val-mF1 0.2192 786 img/s 17s\n"}
+,{"stream_name":"stdout","time":966.033576341,"data":"10:39:52 [shortcut_border_f4] ep 04 loss 1.586 val-mF1 0.2599 788 img/s 17s\n"}
+,{"stream_name":"stdout","time":982.919396486,"data":"10:40:09 [shortcut_border_f4] ep 05 loss 1.286 val-mF1 0.2512 786 img/s 17s\n"}
+,{"stream_name":"stdout","time":999.867405242,"data":"10:40:26 [shortcut_border_f4] ep 06 loss 0.980 val-mF1 0.2420 782 img/s 17s\n"}
+,{"stream_name":"stdout","time":1016.81029618,"data":"10:40:43 [shortcut_border_f4] ep 07 loss 0.685 val-mF1 0.2824 782 img/s 17s\n"}
+,{"stream_name":"stdout","time":1033.766706948,"data":"10:41:00 [shortcut_border_f4] ep 08 loss 0.442 val-mF1 0.2974 782 img/s 17s\n"}
+,{"stream_name":"stdout","time":1050.705716994,"data":"10:41:17 [shortcut_border_f4] ep 09 loss 0.310 val-mF1 0.2969 783 img/s 17s\n"}
+,{"stream_name":"stdout","time":1067.622296687,"data":"10:41:34 [shortcut_border_f4] ep 10 loss 0.206 val-mF1 0.2843 783 img/s 17s\n"}
+,{"stream_name":"stdout","time":1084.513426482,"data":"10:41:50 [shortcut_border_f4] ep 11 loss 0.105 val-mF1 0.3233 785 img/s 17s\n"}
+,{"stream_name":"stdout","time":1101.403780142,"data":"10:42:07 [shortcut_border_f4] ep 12 loss 0.053 val-mF1 0.3275 785 img/s 17s\n"}
+,{"stream_name":"stdout","time":1118.291211087,"data":"10:42:24 [shortcut_border_f4] ep 13 loss 0.028 val-mF1 0.3523 786 img/s 17s\n"}
+,{"stream_name":"stdout","time":1135.156310985,"data":"10:42:41 [shortcut_border_f4] ep 14 loss 0.016 val-mF1 0.3601 787 img/s 17s\n"}
+,{"stream_name":"stdout","time":1151.994318588,"data":"10:42:58 [shortcut_border_f4] ep 15 loss 0.007 val-mF1 0.3590 788 img/s 17s\n"}
+,{"stream_name":"stdout","time":1168.83074809,"data":"10:43:15 [shortcut_border_f4] ep 16 loss 0.002 val-mF1 0.3716 788 img/s 17s\n"}
+,{"stream_name":"stdout","time":1185.703222554,"data":"10:43:32 [shortcut_border_f4] ep 17 loss 0.001 val-mF1 0.3648 786 img/s 17s\n"}
+,{"stream_name":"stdout","time":1202.545039872,"data":"10:43:48 [shortcut_border_f4] ep 18 loss 0.001 val-mF1 0.3740 787 img/s 17s\n"}
+,{"stream_name":"stdout","time":1219.361310619,"data":"10:44:05 [shortcut_border_f4] ep 19 loss 0.001 val-mF1 0.3662 789 img/s 17s\n"}
+,{"stream_name":"stdout","time":1236.199955544,"data":"10:44:22 [shortcut_border_f4] ep 20 loss 0.001 val-mF1 0.3680 787 img/s 17s\n"}
+,{"stream_name":"stdout","time":1253.041281227,"data":"10:44:39 [shortcut_border_f4] ep 21 loss 0.001 val-mF1 0.3738 787 img/s 17s\n"}
+,{"stream_name":"stdout","time":1269.900843403,"data":"10:44:56 [shortcut_border_f4] ep 22 loss 0.001 val-mF1 0.3692 786 img/s 17s\n"}
+,{"stream_name":"stdout","time":1286.736815037,"data":"10:45:13 [shortcut_border_f4] ep 23 loss 0.001 val-mF1 0.3762 787 img/s 17s\n"}
+,{"stream_name":"stdout","time":1303.628269158,"data":"10:45:30 [shortcut_border_f4] ep 24 loss 0.001 val-mF1 0.3763 785 img/s 17s\n"}
+,{"stream_name":"stdout","time":1306.097121774,"data":"10:45:32 [shortcut_border_f4] TEST acc 0.4087 bal-acc 0.3617 macro-F1 0.3615 AUC 0.8483 (7.1 min)\n"}
+,{"stream_name":"stdout","time":1307.54719194,"data":"10:45:33 all done in 21.5 min; failed: []\n"}
+,{"stream_name":"stderr","time":1310.046080502,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1310.046114444,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1310.245624303,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1310.245748281,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1311.007713391,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1312.098679853,"data":"[NbConvertApp] Writing 511448 bytes to __results__.html\n"}
+]

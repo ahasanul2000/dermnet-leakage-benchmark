@@ -1,0 +1,128 @@
+[{"stream_name":"stdout","time":3.7125801899999997,"data":"04:53:09 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data-leaky\n"}
+,{"stream_name":"stdout","time":3.997497037,"data":"04:53:10 LEAKAGE STUDY: splits deliberately ignore duplicates; results are not used for model selection\n"}
+,{"stream_name":"stdout","time":4.025839977,"data":"04:53:10 folds OK: 19559 files, 17303 groups, fold sizes [4002, 15557]\n"}
+,{"stream_name":"stdout","time":21.375788073,"data":"04:53:27 cache pre-read in 17s\n"}
+,{"stream_name":"stdout","time":30.326358401,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":30.326394983,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":30.326403159,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":30.332793264,"data":"04:53:36 4 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":34.428855865,"data":"04:53:40 [leak_official_dhfinal] train 14001 inner-val 1556 test 4002  lr 0.00015\n"}
+,{"stream_name":"stdout","time":34.428900497,"data":"04:53:40 [leak_official_swint] train 14001 inner-val 1556 test 4002  lr 0.00015\n"}
+,{"stream_name":"stderr","time":46.61839693,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.624885641,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":135.426628063,"data":"04:55:21 [leak_official_swint] ep 00 loss 2.576 val-mF1 0.2902 168 img/s 87s\n"}
+,{"stream_name":"stdout","time":137.270498315,"data":"04:55:23 [leak_official_dhfinal] ep 00 loss 2.602 val-mF1 0.2848 166 img/s 88s\n"}
+,{"stream_name":"stdout","time":225.709348239,"data":"04:56:51 [leak_official_swint] ep 01 loss 1.952 val-mF1 0.3800 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":226.748069792,"data":"04:56:53 [leak_official_dhfinal] ep 01 loss 1.937 val-mF1 0.4136 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":316.447227125,"data":"04:58:22 [leak_official_dhfinal] ep 02 loss 1.587 val-mF1 0.4496 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":317.016247447,"data":"04:58:23 [leak_official_swint] ep 02 loss 1.591 val-mF1 0.4263 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":406.093287552,"data":"04:59:52 [leak_official_dhfinal] ep 03 loss 1.266 val-mF1 0.5191 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":407.844974078,"data":"04:59:54 [leak_official_swint] ep 03 loss 1.282 val-mF1 0.5217 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":495.591687513,"data":"05:01:21 [leak_official_dhfinal] ep 04 loss 1.022 val-mF1 0.5649 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":499.088091643,"data":"05:01:25 [leak_official_swint] ep 04 loss 1.052 val-mF1 0.5671 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":585.106193352,"data":"05:02:51 [leak_official_dhfinal] ep 05 loss 0.850 val-mF1 0.5796 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":589.868693447,"data":"05:02:56 [leak_official_swint] ep 05 loss 0.876 val-mF1 0.5928 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":674.708675954,"data":"05:04:20 [leak_official_dhfinal] ep 06 loss 0.695 val-mF1 0.6263 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":680.762985786,"data":"05:04:27 [leak_official_swint] ep 06 loss 0.692 val-mF1 0.6097 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":764.283534154,"data":"05:05:50 [leak_official_dhfinal] ep 07 loss 0.563 val-mF1 0.6137 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":771.58100215,"data":"05:05:57 [leak_official_swint] ep 07 loss 0.567 val-mF1 0.6291 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":854.003904219,"data":"05:07:20 [leak_official_dhfinal] ep 08 loss 0.443 val-mF1 0.6546 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":862.667990089,"data":"05:07:28 [leak_official_swint] ep 08 loss 0.459 val-mF1 0.6272 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":943.537561823,"data":"05:08:49 [leak_official_dhfinal] ep 09 loss 0.393 val-mF1 0.6532 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":953.680366793,"data":"05:08:59 [leak_official_swint] ep 09 loss 0.386 val-mF1 0.6438 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":1032.859313702,"data":"05:10:19 [leak_official_dhfinal] ep 10 loss 0.310 val-mF1 0.6397 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1044.019285988,"data":"05:10:30 [leak_official_swint] ep 10 loss 0.314 val-mF1 0.6478 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":1122.470547374,"data":"05:11:48 [leak_official_dhfinal] ep 11 loss 0.273 val-mF1 0.6449 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1135.008716758,"data":"05:12:01 [leak_official_swint] ep 11 loss 0.275 val-mF1 0.6497 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":1211.781815388,"data":"05:13:18 [leak_official_dhfinal] ep 12 loss 0.227 val-mF1 0.6580 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1225.204016987,"data":"05:13:31 [leak_official_swint] ep 12 loss 0.231 val-mF1 0.6694 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":1301.479805506,"data":"05:14:47 [leak_official_dhfinal] ep 13 loss 0.199 val-mF1 0.6709 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1315.729792191,"data":"05:15:01 [leak_official_swint] ep 13 loss 0.196 val-mF1 0.6539 161 img/s 90s\n"}
+,{"stream_name":"stdout","time":1390.865860097,"data":"05:16:17 [leak_official_dhfinal] ep 14 loss 0.169 val-mF1 0.6654 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1405.730768483,"data":"05:16:31 [leak_official_swint] ep 14 loss 0.160 val-mF1 0.6705 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":1480.100094723,"data":"05:17:46 [leak_official_dhfinal] ep 15 loss 0.141 val-mF1 0.6823 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1495.426277186,"data":"05:18:01 [leak_official_swint] ep 15 loss 0.142 val-mF1 0.6852 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1569.44939555,"data":"05:19:15 [leak_official_dhfinal] ep 16 loss 0.114 val-mF1 0.6766 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1584.971214371,"data":"05:19:31 [leak_official_swint] ep 16 loss 0.111 val-mF1 0.6863 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1658.811087731,"data":"05:20:45 [leak_official_dhfinal] ep 17 loss 0.108 val-mF1 0.6888 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1674.960526888,"data":"05:21:01 [leak_official_swint] ep 17 loss 0.107 val-mF1 0.6896 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":1748.356136299,"data":"05:22:14 [leak_official_dhfinal] ep 18 loss 0.096 val-mF1 0.6832 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1764.34006692,"data":"05:22:30 [leak_official_swint] ep 18 loss 0.088 val-mF1 0.6851 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1838.010200827,"data":"05:23:44 [leak_official_dhfinal] ep 19 loss 0.081 val-mF1 0.6934 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1853.897719392,"data":"05:24:00 [leak_official_swint] ep 19 loss 0.084 val-mF1 0.6855 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":1927.281235817,"data":"05:25:13 [leak_official_dhfinal] ep 20 loss 0.075 val-mF1 0.6907 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":1943.747548366,"data":"05:25:30 [leak_official_swint] ep 20 loss 0.076 val-mF1 0.6847 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":2016.417951155,"data":"05:26:42 [leak_official_dhfinal] ep 21 loss 0.072 val-mF1 0.6954 164 img/s 89s\n"}
+,{"stream_name":"stdout","time":2033.483125929,"data":"05:26:59 [leak_official_swint] ep 21 loss 0.072 val-mF1 0.6850 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":2105.934958096,"data":"05:28:12 [leak_official_dhfinal] ep 22 loss 0.068 val-mF1 0.6938 163 img/s 89s\n"}
+,{"stream_name":"stdout","time":2123.215496411,"data":"05:28:29 [leak_official_swint] ep 22 loss 0.067 val-mF1 0.6792 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":2195.467352588,"data":"05:29:41 [leak_official_dhfinal] ep 23 loss 0.069 val-mF1 0.6934 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":2213.186999973,"data":"05:29:59 [leak_official_swint] ep 23 loss 0.066 val-mF1 0.6791 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":2213.187039565,"data":"05:29:59 [leak_official_swint] early stop at epoch 23\n"}
+,{"stream_name":"stdout","time":2222.685697985,"data":"05:30:08 [leak_official_swint] TEST acc 0.7376 bal-acc 0.7014 macro-F1 0.7039 AUC 0.9701 (36.1 min)\n"}
+,{"stream_name":"stdout","time":2232.355322327,"data":"05:30:18 [leak_random_swint_f0] train 14082 inner-val 1565 test 3912  lr 0.00015\n"}
+,{"stream_name":"stderr","time":2235.874545757,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2285.05801605,"data":"05:31:11 [leak_official_dhfinal] ep 24 loss 0.066 val-mF1 0.6946 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":2294.465074955,"data":"05:31:20 [leak_official_dhfinal] TEST acc 0.7466 bal-acc 0.7135 macro-F1 0.7166 AUC 0.9718 (37.3 min)\n"}
+,{"stream_name":"stdout","time":2298.908785672,"data":"05:31:25 [leak_random_swint_f1] train 14082 inner-val 1565 test 3912  lr 0.00015\n"}
+,{"stream_name":"stderr","time":2302.504249169,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2328.983561609,"data":"05:31:55 [leak_random_swint_f0] ep 00 loss 2.578 val-mF1 0.2728 158 img/s 93s\n"}
+,{"stream_name":"stdout","time":2393.025058872,"data":"05:32:59 [leak_random_swint_f1] ep 00 loss 2.563 val-mF1 0.2974 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":2421.03052306,"data":"05:33:27 [leak_random_swint_f0] ep 01 loss 1.951 val-mF1 0.4006 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":2482.623564804,"data":"05:34:28 [leak_random_swint_f1] ep 01 loss 1.908 val-mF1 0.4317 164 img/s 89s\n"}
+,{"stream_name":"stdout","time":2513.587847938,"data":"05:34:59 [leak_random_swint_f0] ep 02 loss 1.587 val-mF1 0.4661 159 img/s 92s\n"}
+,{"stream_name":"stdout","time":2572.049147703,"data":"05:35:58 [leak_random_swint_f1] ep 02 loss 1.554 val-mF1 0.4692 164 img/s 89s\n"}
+,{"stream_name":"stdout","time":2605.925791522,"data":"05:36:32 [leak_random_swint_f0] ep 03 loss 1.273 val-mF1 0.5190 159 img/s 92s\n"}
+,{"stream_name":"stdout","time":2661.658909306,"data":"05:37:27 [leak_random_swint_f1] ep 03 loss 1.237 val-mF1 0.5055 164 img/s 90s\n"}
+,{"stream_name":"stdout","time":2697.639710154,"data":"05:38:03 [leak_random_swint_f0] ep 04 loss 1.027 val-mF1 0.5448 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":2751.316842805,"data":"05:38:57 [leak_random_swint_f1] ep 04 loss 1.006 val-mF1 0.5672 164 img/s 90s\n"}
+,{"stream_name":"stdout","time":2789.183079338,"data":"05:39:35 [leak_random_swint_f0] ep 05 loss 0.846 val-mF1 0.5838 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":2841.001410061,"data":"05:40:27 [leak_random_swint_f1] ep 05 loss 0.824 val-mF1 0.5868 164 img/s 90s\n"}
+,{"stream_name":"stdout","time":2880.947926338,"data":"05:41:07 [leak_random_swint_f0] ep 06 loss 0.674 val-mF1 0.6057 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":2930.634822796,"data":"05:41:56 [leak_random_swint_f1] ep 06 loss 0.656 val-mF1 0.6105 164 img/s 90s\n"}
+,{"stream_name":"stdout","time":2972.592904256,"data":"05:42:38 [leak_random_swint_f0] ep 07 loss 0.536 val-mF1 0.6265 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":3020.10500205,"data":"05:43:26 [leak_random_swint_f1] ep 07 loss 0.542 val-mF1 0.6318 164 img/s 89s\n"}
+,{"stream_name":"stdout","time":3064.311821424,"data":"05:44:10 [leak_random_swint_f0] ep 08 loss 0.453 val-mF1 0.6185 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":3109.195330958,"data":"05:44:55 [leak_random_swint_f1] ep 08 loss 0.446 val-mF1 0.6456 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3156.160148775,"data":"05:45:42 [leak_random_swint_f0] ep 09 loss 0.370 val-mF1 0.6561 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":3198.237075342,"data":"05:46:24 [leak_random_swint_f1] ep 09 loss 0.364 val-mF1 0.6476 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3247.702924873,"data":"05:47:13 [leak_random_swint_f0] ep 10 loss 0.309 val-mF1 0.6606 160 img/s 91s\n"}
+,{"stream_name":"stdout","time":3287.576361877,"data":"05:47:53 [leak_random_swint_f1] ep 10 loss 0.318 val-mF1 0.6572 164 img/s 89s\n"}
+,{"stream_name":"stdout","time":3339.29741973,"data":"05:48:45 [leak_random_swint_f0] ep 11 loss 0.261 val-mF1 0.6554 160 img/s 92s\n"}
+,{"stream_name":"stdout","time":3376.437088377,"data":"05:49:22 [leak_random_swint_f1] ep 11 loss 0.265 val-mF1 0.6604 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3430.635028364,"data":"05:50:16 [leak_random_swint_f0] ep 12 loss 0.229 val-mF1 0.6769 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":3465.238173197,"data":"05:50:51 [leak_random_swint_f1] ep 12 loss 0.223 val-mF1 0.6534 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3521.789326799,"data":"05:51:48 [leak_random_swint_f0] ep 13 loss 0.183 val-mF1 0.6885 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":3554.294881542,"data":"05:52:20 [leak_random_swint_f1] ep 13 loss 0.183 val-mF1 0.6756 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3612.929626556,"data":"05:53:19 [leak_random_swint_f0] ep 14 loss 0.163 val-mF1 0.6690 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":3643.103461749,"data":"05:53:49 [leak_random_swint_f1] ep 14 loss 0.157 val-mF1 0.6777 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3703.780586113,"data":"05:54:50 [leak_random_swint_f0] ep 15 loss 0.136 val-mF1 0.6878 161 img/s 91s\n"}
+,{"stream_name":"stdout","time":3732.029201773,"data":"05:55:18 [leak_random_swint_f1] ep 15 loss 0.134 val-mF1 0.6859 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3794.553102128,"data":"05:56:20 [leak_random_swint_f0] ep 16 loss 0.115 val-mF1 0.6888 162 img/s 91s\n"}
+,{"stream_name":"stdout","time":3820.634135688,"data":"05:56:46 [leak_random_swint_f1] ep 16 loss 0.108 val-mF1 0.7025 166 img/s 89s\n"}
+,{"stream_name":"stdout","time":3885.116525597,"data":"05:57:51 [leak_random_swint_f0] ep 17 loss 0.097 val-mF1 0.6926 162 img/s 91s\n"}
+,{"stream_name":"stdout","time":3909.355058598,"data":"05:58:15 [leak_random_swint_f1] ep 17 loss 0.100 val-mF1 0.6952 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":3975.580058785,"data":"05:59:21 [leak_random_swint_f0] ep 18 loss 0.085 val-mF1 0.6958 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":3998.020724837,"data":"05:59:44 [leak_random_swint_f1] ep 18 loss 0.086 val-mF1 0.7000 165 img/s 89s\n"}
+,{"stream_name":"stdout","time":4066.015681778,"data":"06:00:52 [leak_random_swint_f0] ep 19 loss 0.079 val-mF1 0.6913 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":4086.587333219,"data":"06:01:12 [leak_random_swint_f1] ep 19 loss 0.083 val-mF1 0.6999 166 img/s 89s\n"}
+,{"stream_name":"stdout","time":4156.484069172,"data":"06:02:22 [leak_random_swint_f0] ep 20 loss 0.075 val-mF1 0.6929 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":4174.965589994,"data":"06:02:41 [leak_random_swint_f1] ep 20 loss 0.075 val-mF1 0.6982 166 img/s 88s\n"}
+,{"stream_name":"stdout","time":4246.730349585,"data":"06:03:52 [leak_random_swint_f0] ep 21 loss 0.066 val-mF1 0.6988 163 img/s 90s\n"}
+,{"stream_name":"stdout","time":4263.44387709,"data":"06:04:09 [leak_random_swint_f1] ep 21 loss 0.068 val-mF1 0.6993 166 img/s 88s\n"}
+,{"stream_name":"stdout","time":4337.074687219,"data":"06:05:23 [leak_random_swint_f0] ep 22 loss 0.064 val-mF1 0.6981 162 img/s 90s\n"}
+,{"stream_name":"stdout","time":4352.01022836,"data":"06:05:38 [leak_random_swint_f1] ep 22 loss 0.068 val-mF1 0.7026 166 img/s 89s\n"}
+,{"stream_name":"stdout","time":4427.738795779,"data":"06:06:53 [leak_random_swint_f0] ep 23 loss 0.063 val-mF1 0.6965 162 img/s 91s\n"}
+,{"stream_name":"stdout","time":4440.367655337,"data":"06:07:06 [leak_random_swint_f1] ep 23 loss 0.065 val-mF1 0.7039 166 img/s 88s\n"}
+,{"stream_name":"stdout","time":4518.476347969,"data":"06:08:24 [leak_random_swint_f0] ep 24 loss 0.061 val-mF1 0.6971 162 img/s 91s\n"}
+,{"stream_name":"stdout","time":4527.766373065,"data":"06:08:34 [leak_random_swint_f0] TEST acc 0.7244 bal-acc 0.6987 macro-F1 0.6969 AUC 0.9694 (38.0 min)\n"}
+,{"stream_name":"stdout","time":4528.810638848,"data":"06:08:35 [leak_random_swint_f1] ep 24 loss 0.065 val-mF1 0.7042 166 img/s 88s\n"}
+,{"stream_name":"stdout","time":4537.983105275,"data":"06:08:44 [leak_random_swint_f1] TEST acc 0.7311 bal-acc 0.7034 macro-F1 0.7079 AUC 0.9702 (37.1 min)\n"}
+,{"stream_name":"stdout","time":4539.354361486,"data":"06:08:45 all done in 75.2 min; failed: []\n"}
+,{"stream_name":"stderr","time":4542.254311453,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4542.254341125,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4542.540680879,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4542.54070894,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4543.424893144,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4544.874656355,"data":"[NbConvertApp] Writing 655109 bytes to __results__.html\n"}
+]

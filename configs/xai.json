@@ -1,0 +1,38 @@
+{
+ "stage": "xai",
+ "n_images": 460,
+ "ig_steps": 32,
+ "del_steps": 16,
+ "n_sanity": 64,
+ "bs": 16,
+ "n_montage": 12,
+ "kernel_sources": [
+  "ahasanulhaquedidar/dermhiera-cv-base-b",
+  "ahasanulhaquedidar/dermhiera-cv-final-a"
+ ],
+ "models": [
+  {
+   "tag": "swint",
+   "model": "swin_tiny_patch4_window7_224.ms_in1k",
+   "weights": "weights_swint_f0.pt"
+  },
+  {
+   "tag": "convnext",
+   "model": "convnext_tiny.fb_in1k",
+   "weights": "weights_convnextt_f0.pt"
+  },
+  {
+   "tag": "dermhiera",
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none"
+   },
+   "weights": "weights_dhfinal_r0_f0.pt"
+  }
+ ]
+}

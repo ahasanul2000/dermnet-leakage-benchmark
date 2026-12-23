@@ -1,0 +1,154 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "none",
+    "supcon": "none",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A1_bare"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": true,
+    "hla": "none",
+    "supcon": "none",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A2_amff"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "topdown",
+    "supcon": "none",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A3_hla"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "none",
+    "supcon": "ca",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A4_casupcon"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "none",
+    "supcon": "none",
+    "thh": true
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A5_thh"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": true,
+    "hla": "topdown",
+    "supcon": "none",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A6_amff_hla"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "amff": true,
+    "hla": "topdown",
+    "supcon": "ca",
+    "thh": false
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A7_amff_hla_casupcon"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {},
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_A8_full"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "hla": "independent"
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_D1_hla_independent"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {
+    "supcon": "plain"
+   },
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "abl_D2_supcon_plain"
+  }
+ ]
+}

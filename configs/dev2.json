@@ -1,0 +1,113 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "none",
+    "thh": false,
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "supcon": "none"
+   },
+   "tag": "dev2_S0_bare"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "supcon": "none"
+   },
+   "tag": "dev2_S1_hla"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "amff": true,
+    "hla": "topdown",
+    "thh": false,
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "supcon": "none"
+   },
+   "tag": "dev2_S2_hla_amff"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "amff": false,
+    "hla": "topdown",
+    "thh": true,
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "supcon": "none"
+   },
+   "tag": "dev2_S3_hla_thh"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "amff": true,
+    "hla": "topdown",
+    "thh": true,
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "supcon": "none"
+   },
+   "tag": "dev2_S4_hla_amff_thh"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "swin_tiny_patch4_window7_224.ms_in1k",
+   "tag": "dev2_ref_swint_timm"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "supcon": "plain"
+   },
+   "tag": "abl_D2_supcon_plain"
+  }
+ ]
+}

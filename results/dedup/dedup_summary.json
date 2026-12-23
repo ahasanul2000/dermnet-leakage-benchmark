@@ -1,0 +1,13 @@
+{
+ "files_checked": 17739,
+ "k": 20,
+ "candidates": 287153,
+ "verified_pairs": 281948,
+ "companion_pairs_in_clean_set": 950,
+ "companion_pairs_reconfirmed": 688,
+ "new_links": 86,
+ "new_links_cross_fold": 71,
+ "new_links_cross_class": 2,
+ "files_in_new_cross_fold_links": 136,
+ "minutes": 80.68135998249053
+}

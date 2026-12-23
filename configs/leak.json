@@ -1,0 +1,55 @@
+{
+ "stage": "jobs",
+ "leakage_study": true,
+ "data_kernel": "ahasanulhaquedidar/dermhiera-data-leaky",
+ "jobs": [
+  {
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "lr": 0.00015,
+   "model": "swin_tiny_patch4_window7_224.ms_in1k",
+   "split_col": "official",
+   "fold": 0,
+   "tag": "leak_official_swint"
+  },
+  {
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "lr": 0.00015,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none"
+   },
+   "split_col": "official",
+   "fold": 0,
+   "tag": "leak_official_dhfinal"
+  },
+  {
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "lr": 0.00015,
+   "model": "swin_tiny_patch4_window7_224.ms_in1k",
+   "split_col": "random",
+   "fold": 0,
+   "tag": "leak_random_swint_f0"
+  },
+  {
+   "epochs": 25,
+   "warmup": 2,
+   "patience": 6,
+   "lr": 0.00015,
+   "model": "swin_tiny_patch4_window7_224.ms_in1k",
+   "split_col": "random",
+   "fold": 1,
+   "tag": "leak_random_swint_f1"
+  }
+ ]
+}

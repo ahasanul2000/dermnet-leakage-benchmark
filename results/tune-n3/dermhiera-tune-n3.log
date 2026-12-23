@@ -1,0 +1,45 @@
+[{"stream_name":"stdout","time":3.157237196,"data":"05:03:21 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":3.447526024,"data":"05:03:21 folds OK: 17739 files, 16811 groups, fold sizes [3546, 3563, 3579, 3528, 3523]\n"}
+,{"stream_name":"stdout","time":16.648959612,"data":"05:03:35 cache pre-read in 13s\n"}
+,{"stream_name":"stdout","time":24.599066483,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":24.599097374,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":24.599102858,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":24.604765985,"data":"05:03:43 2 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":28.389260349,"data":"05:03:46 [tune_N3_lr0.00045] train 12777 inner-val 1416 test 3546  lr 0.00045\n"}
+,{"stream_name":"stdout","time":28.38930726,"data":"05:03:46 [tune_N3_lr5e-05] train 12777 inner-val 1416 test 3546  lr 5e-05\n"}
+,{"stream_name":"stderr","time":39.959255576,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.969673817,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":122.674583362,"data":"05:05:21 [tune_N3_lr0.00045] ep 00 loss 2.389 val-mF1 0.2809 166 img/s 80s\n"}
+,{"stream_name":"stdout","time":122.692605989,"data":"05:05:21 [tune_N3_lr5e-05] ep 00 loss 2.678 val-mF1 0.2708 166 img/s 80s\n"}
+,{"stream_name":"stdout","time":200.383575561,"data":"05:06:38 [tune_N3_lr0.00045] ep 01 loss 2.038 val-mF1 0.3149 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":201.688881844,"data":"05:06:40 [tune_N3_lr5e-05] ep 01 loss 1.955 val-mF1 0.3834 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":278.117327051,"data":"05:07:56 [tune_N3_lr0.00045] ep 02 loss 1.820 val-mF1 0.3805 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":280.397658266,"data":"05:07:58 [tune_N3_lr5e-05] ep 02 loss 1.603 val-mF1 0.4491 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":355.776490516,"data":"05:09:14 [tune_N3_lr0.00045] ep 03 loss 1.598 val-mF1 0.4172 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":358.96747444,"data":"05:09:17 [tune_N3_lr5e-05] ep 03 loss 1.332 val-mF1 0.4960 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":433.624696237,"data":"05:10:32 [tune_N3_lr0.00045] ep 04 loss 1.393 val-mF1 0.4626 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":437.613626592,"data":"05:10:36 [tune_N3_lr5e-05] ep 04 loss 1.132 val-mF1 0.4972 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":511.404519956,"data":"05:11:49 [tune_N3_lr0.00045] ep 05 loss 1.174 val-mF1 0.5232 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":516.192600916,"data":"05:11:54 [tune_N3_lr5e-05] ep 05 loss 0.965 val-mF1 0.5625 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":589.216496945,"data":"05:13:07 [tune_N3_lr0.00045] ep 06 loss 0.914 val-mF1 0.5775 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":594.781542704,"data":"05:13:13 [tune_N3_lr5e-05] ep 06 loss 0.824 val-mF1 0.5642 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":667.086410908,"data":"05:14:25 [tune_N3_lr0.00045] ep 07 loss 0.674 val-mF1 0.5861 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":673.423859477,"data":"05:14:31 [tune_N3_lr5e-05] ep 07 loss 0.706 val-mF1 0.5799 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":744.977794015,"data":"05:15:43 [tune_N3_lr0.00045] ep 08 loss 0.464 val-mF1 0.6080 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":752.127472607,"data":"05:15:50 [tune_N3_lr5e-05] ep 08 loss 0.632 val-mF1 0.5857 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":822.669757022,"data":"05:17:01 [tune_N3_lr0.00045] ep 09 loss 0.303 val-mF1 0.6444 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":830.739377583,"data":"05:17:09 [tune_N3_lr5e-05] ep 09 loss 0.570 val-mF1 0.6039 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":900.403508075,"data":"05:18:18 [tune_N3_lr0.00045] ep 10 loss 0.216 val-mF1 0.6588 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":909.568264524,"data":"05:18:28 [tune_N3_lr5e-05] ep 10 loss 0.541 val-mF1 0.6038 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":978.183554934,"data":"05:19:36 [tune_N3_lr0.00045] ep 11 loss 0.180 val-mF1 0.6590 171 img/s 78s\n"}
+,{"stream_name":"stdout","time":978.270312765,"data":"05:19:36 [tune_N3_lr0.00045] best inner-val macro-F1 0.6590 (15.6 min)\n"}
+,{"stream_name":"stdout","time":988.36320736,"data":"05:19:46 [tune_N3_lr5e-05] ep 11 loss 0.530 val-mF1 0.6006 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":988.398555241,"data":"05:19:46 [tune_N3_lr5e-05] best inner-val macro-F1 0.6039 (15.8 min)\n"}
+,{"stream_name":"stdout","time":989.788749657,"data":"05:19:48 all done in 16.1 min; failed: []\n"}
+,{"stream_name":"stderr","time":992.444477615,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":992.444502846,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":992.710342021,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":992.710367356,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":993.573391029,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":994.798570947,"data":"[NbConvertApp] Writing 520927 bytes to __results__.html\n"}
+]

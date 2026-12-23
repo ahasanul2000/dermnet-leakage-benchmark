@@ -1,0 +1,116 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true,
+    "zoom_src": "cam"
+   },
+   "repeat": 0,
+   "tag": "dev7_C1_zoom_cam_r0",
+   "save_weights": true
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "hla_logit": "content",
+    "zoom": true
+   },
+   "repeat": 0,
+   "tag": "dev7_H1_contenthla_zoom_hla_r0",
+   "save_weights": true
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "hla_logit": "content",
+    "zoom": true,
+    "zoom_src": "cam"
+   },
+   "repeat": 1,
+   "tag": "dev7_C2_contenthla_zoom_cam_r1",
+   "save_weights": false
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true,
+    "zoom_src": "cam"
+   },
+   "repeat": 2,
+   "tag": "dev7_C1_zoom_cam_r2",
+   "save_weights": false
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "hla_logit": "content",
+    "zoom": true
+   },
+   "repeat": 2,
+   "tag": "dev7_H1_contenthla_zoom_hla_r2",
+   "save_weights": false
+  }
+ ]
+}

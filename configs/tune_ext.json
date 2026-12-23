@@ -1,0 +1,96 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "model": "vgg19.tv_in1k",
+   "fold": 0,
+   "lr": 1.67e-05,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_vgg19_lr1.67e-05"
+  },
+  {
+   "model": "dermhiera",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_dermhiera_lr0.00135",
+   "arch": {}
+  },
+  {
+   "model": "convnext_tiny.fb_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_convnextt_lr0.00135"
+  },
+  {
+   "model": "efficientnet_b3.ra2_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_effb3_lr0.00135"
+  },
+  {
+   "model": "legacy_xception.tf_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_xception_lr0.00135"
+  },
+  {
+   "model": "densenet121.tv_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_densenet121_lr0.00135"
+  },
+  {
+   "model": "resnet50.tv2_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_resnet50_lr0.00135"
+  },
+  {
+   "model": "inception_v3.tv_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_inceptionv3_lr0.00135"
+  },
+  {
+   "model": "mobilenetv3_large_100.ra_in1k",
+   "fold": 0,
+   "lr": 0.00135,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_mobilenetv3l_lr0.00135"
+  }
+ ]
+}

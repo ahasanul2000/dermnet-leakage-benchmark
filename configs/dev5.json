@@ -1,0 +1,128 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true
+   },
+   "repeat": 0,
+   "tag": "dev5_Z1_zoom_r0"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true,
+    "zoom_aux": 0
+   },
+   "repeat": 0,
+   "tag": "dev5_Z2_zoom_noaux_r0"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true
+   },
+   "repeat": 1,
+   "tag": "dev5_Z1_zoom_r1"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true,
+    "zoom_aux": 0
+   },
+   "repeat": 1,
+   "tag": "dev5_Z2_zoom_noaux_r1"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true
+   },
+   "repeat": 2,
+   "tag": "dev5_Z1_zoom_r2"
+  },
+  {
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "model": "dermhiera",
+   "arch": {
+    "backbone": "swin_tiny_patch4_window7_224.ms_in1k",
+    "native": true,
+    "amff": false,
+    "hla": "topdown",
+    "thh": false,
+    "supcon": "none",
+    "zoom": true,
+    "zoom_aux": 0
+   },
+   "repeat": 2,
+   "tag": "dev5_Z2_zoom_noaux_r2"
+  }
+ ]
+}

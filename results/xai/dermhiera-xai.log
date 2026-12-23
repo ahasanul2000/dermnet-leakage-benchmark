@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":10.380180969,"data":"10:54:48 xai: 460 test images, 3 models, device cuda\n"}
+,{"stream_name":"stdout","time":21.840070643,"data":"10:55:00 [swint] target layer layers.3; methods ['gradcam', 'gradcampp', 'ig', 'random']\n"}
+,{"stream_name":"stdout","time":40.397486121,"data":"10:55:18 [swint] 16/460 images, 19s\n"}
+,{"stream_name":"stdout","time":173.205877282,"data":"10:57:31 [swint] 144/460 images, 151s\n"}
+,{"stream_name":"stdout","time":308.293683915,"data":"10:59:46 [swint] 272/460 images, 286s\n"}
+,{"stream_name":"stdout","time":443.846030836,"data":"11:02:02 [swint] 400/460 images, 422s\n"}
+,{"stream_name":"stdout","time":572.033599461,"data":"11:04:10 [swint] gradcam: del 0.357 ins 0.676 | gradcampp: del 0.365 ins 0.670 | ig: del 0.330 ins 0.601 | random: del 0.444 ins 0.445 | sanity {'gradcam_top': 0.0012313792673438262, 'ig_top': 0.8340663817893726, 'gradcam_full': 0.021980547131198007, 'ig_full': 0.6103835011527935}\n"}
+,{"stream_name":"stdout","time":574.263205213,"data":"11:04:12 [convnext] target layer stages.3; methods ['gradcam', 'gradcampp', 'ig', 'random']\n"}
+,{"stream_name":"stdout","time":589.769085335,"data":"11:04:28 [convnext] 16/460 images, 16s\n"}
+,{"stream_name":"stdout","time":705.2565414,"data":"11:06:23 [convnext] 144/460 images, 131s\n"}
+,{"stream_name":"stdout","time":820.290489638,"data":"11:08:18 [convnext] 272/460 images, 246s\n"}
+,{"stream_name":"stdout","time":935.76496816,"data":"11:10:14 [convnext] 400/460 images, 362s\n"}
+,{"stream_name":"stdout","time":1046.089315869,"data":"11:12:04 [convnext] gradcam: del 0.313 ins 0.691 | gradcampp: del 0.330 ins 0.679 | ig: del 0.286 ins 0.639 | random: del 0.434 ins 0.423 | sanity {'gradcam_top': 0.036337396006718224, 'ig_top': 0.902993926265558, 'gradcam_full': 0.0865406424161062, 'ig_full': 0.7521649372270707}\n"}
+,{"stream_name":"stdout","time":1048.407060476,"data":"11:12:06 [dermhiera] target layer backbone.layers_3; methods ['gradcam', 'gradcampp', 'ig', 'random', 'hla']\n"}
+,{"stream_name":"stdout","time":1067.616484857,"data":"11:12:25 [dermhiera] 16/460 images, 19s\n"}
+,{"stream_name":"stdout","time":1220.813850517,"data":"11:14:59 [dermhiera] 144/460 images, 172s\n"}
+,{"stream_name":"stdout","time":1373.859448084,"data":"11:17:32 [dermhiera] 272/460 images, 325s\n"}
+,{"stream_name":"stdout","time":1527.73599252,"data":"11:20:06 [dermhiera] 400/460 images, 479s\n"}
+,{"stream_name":"stderr","time":1644.230213342,"data":"/kaggle/src/script.py:939: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.\n"}
+,{"stream_name":"stderr","time":1644.230264412,"data":"  rho = [spearmanr(a_[j], b_[j]).correlation for j in range(len(a_))]\n"}
+,{"stream_name":"stdout","time":1666.269965763,"data":"11:22:24 [dermhiera] gradcam: del 0.332 ins 0.651 | gradcampp: del 0.340 ins 0.645 | ig: del 0.321 ins 0.587 | random: del 0.432 ins 0.435 | hla: del 0.609 ins 0.383 | sanity {'gradcam_top': -0.03584369497452962, 'ig_top': 0.8322238586569009, 'hla_top': -0.254569645919735, 'gradcam_full': -0.012218198022573498, 'ig_full': 0.6198973725142682, 'hla_full': -0.6167353867875682}\n"}
+,{"stream_name":"stdout","time":1677.669446911,"data":"11:22:35 xai done\n"}
+,{"stream_name":"stderr","time":1684.618929928,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1684.618967462,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1684.829802975,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1684.829837543,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1685.623579461,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1686.858167547,"data":"[NbConvertApp] Writing 627145 bytes to __results__.html\n"}
+]

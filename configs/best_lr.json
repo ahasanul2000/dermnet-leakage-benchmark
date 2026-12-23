@@ -1,0 +1,13 @@
+{
+ "convnext_tiny.fb_in1k": 0.00045,
+ "densenet121.tv_in1k": 0.00045,
+ "dermhiera": 0.00045,
+ "efficientnet_b3.ra2_in1k": 0.00045,
+ "inception_v3.tv_in1k": 0.00045,
+ "legacy_xception.tf_in1k": 0.00045,
+ "mobilenetv3_large_100.ra_in1k": 0.00135,
+ "resnet50.tv2_in1k": 0.00045,
+ "swin_tiny_patch4_window7_224.ms_in1k": 0.00015,
+ "vgg19.tv_in1k": 5e-05,
+ "vit_base_patch16_224.augreg_in1k": 0.00015
+}

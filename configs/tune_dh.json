@@ -1,0 +1,38 @@
+{
+ "stage": "jobs",
+ "jobs": [
+  {
+   "model": "dermhiera",
+   "arch": {},
+   "fold": 0,
+   "lr": 5e-05,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_dermhiera_lr5e-05"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {},
+   "fold": 0,
+   "lr": 0.00015,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_dermhiera_lr0.00015"
+  },
+  {
+   "model": "dermhiera",
+   "arch": {},
+   "fold": 0,
+   "lr": 0.00045,
+   "epochs": 12,
+   "warmup": 1,
+   "patience": 12,
+   "eval_test": false,
+   "tag": "tune_dermhiera_lr0.00045"
+  }
+ ]
+}

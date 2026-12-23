@@ -1,0 +1,150 @@
+[{"stream_name":"stdout","time":3.032790786,"data":"03:36:07 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":3.3415434680000002,"data":"03:36:07 folds OK: 17739 files, 16811 groups, fold sizes [3546, 3563, 3579, 3528, 3523]\n"}
+,{"stream_name":"stdout","time":17.145525794,"data":"03:36:21 cache pre-read in 14s\n"}
+,{"stream_name":"stdout","time":25.534759469,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":25.534790409,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":25.534794842,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":25.540861169,"data":"03:36:29 9 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":29.29432818,"data":"03:36:33 [dev4_N1_native_hla_amff_r0] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stdout","time":29.294369271,"data":"03:36:33 [dev4_N2_native_hla_amff_attnpool_r0] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":41.073708927,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.090292802,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":137.256938882,"data":"03:38:21 [dev4_N1_native_hla_amff_r0] ep 00 loss 2.449 val-mF1 0.3195 142 img/s 93s\n"}
+,{"stream_name":"stdout","time":139.482014105,"data":"03:38:23 [dev4_N2_native_hla_amff_attnpool_r0] ep 00 loss 2.451 val-mF1 0.3061 139 img/s 96s\n"}
+,{"stream_name":"stdout","time":223.641673417,"data":"03:39:47 [dev4_N1_native_hla_amff_r0] ep 01 loss 1.766 val-mF1 0.4175 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":228.902317318,"data":"03:39:53 [dev4_N2_native_hla_amff_attnpool_r0] ep 01 loss 1.783 val-mF1 0.3829 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":310.011936542,"data":"03:41:14 [dev4_N1_native_hla_amff_r0] ep 02 loss 1.375 val-mF1 0.4664 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":318.687679696,"data":"03:41:22 [dev4_N2_native_hla_amff_attnpool_r0] ep 02 loss 1.385 val-mF1 0.4901 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":396.372667816,"data":"03:42:40 [dev4_N1_native_hla_amff_r0] ep 03 loss 1.072 val-mF1 0.5267 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":408.614722262,"data":"03:42:52 [dev4_N2_native_hla_amff_attnpool_r0] ep 03 loss 1.082 val-mF1 0.5317 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":482.742467446,"data":"03:44:06 [dev4_N1_native_hla_amff_r0] ep 04 loss 0.830 val-mF1 0.5938 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":498.557486231,"data":"03:44:22 [dev4_N2_native_hla_amff_attnpool_r0] ep 04 loss 0.832 val-mF1 0.5874 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":569.076048772,"data":"03:45:33 [dev4_N1_native_hla_amff_r0] ep 05 loss 0.608 val-mF1 0.6056 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":588.463543325,"data":"03:45:52 [dev4_N2_native_hla_amff_attnpool_r0] ep 05 loss 0.614 val-mF1 0.6076 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":655.304012699,"data":"03:46:59 [dev4_N1_native_hla_amff_r0] ep 06 loss 0.438 val-mF1 0.6392 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":678.376297313,"data":"03:47:22 [dev4_N2_native_hla_amff_attnpool_r0] ep 06 loss 0.439 val-mF1 0.6454 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":741.551878499,"data":"03:48:25 [dev4_N1_native_hla_amff_r0] ep 07 loss 0.301 val-mF1 0.6449 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":768.227783523,"data":"03:48:52 [dev4_N2_native_hla_amff_attnpool_r0] ep 07 loss 0.303 val-mF1 0.6652 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":827.756279807,"data":"03:49:51 [dev4_N1_native_hla_amff_r0] ep 08 loss 0.220 val-mF1 0.6797 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":858.109756652,"data":"03:50:22 [dev4_N2_native_hla_amff_attnpool_r0] ep 08 loss 0.219 val-mF1 0.6532 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":913.984810066,"data":"03:51:18 [dev4_N1_native_hla_amff_r0] ep 09 loss 0.155 val-mF1 0.6773 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":947.859722041,"data":"03:51:52 [dev4_N2_native_hla_amff_attnpool_r0] ep 09 loss 0.160 val-mF1 0.6806 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":1000.155341837,"data":"03:52:44 [dev4_N1_native_hla_amff_r0] ep 10 loss 0.127 val-mF1 0.6835 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":1037.664597067,"data":"03:53:21 [dev4_N2_native_hla_amff_attnpool_r0] ep 10 loss 0.126 val-mF1 0.6784 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":1086.419790332,"data":"03:54:10 [dev4_N1_native_hla_amff_r0] ep 11 loss 0.117 val-mF1 0.6807 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":1086.459395081,"data":"03:54:10 [dev4_N1_native_hla_amff_r0] best inner-val macro-F1 0.6835 (17.4 min)\n"}
+,{"stream_name":"stdout","time":1095.411957619,"data":"03:54:19 [dev4_N3_native_hla_r0] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":1098.693270294,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1127.704070288,"data":"03:54:51 [dev4_N2_native_hla_amff_attnpool_r0] ep 11 loss 0.117 val-mF1 0.6809 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":1127.799078689,"data":"03:54:51 [dev4_N2_native_hla_amff_attnpool_r0] best inner-val macro-F1 0.6809 (18.1 min)\n"}
+,{"stream_name":"stdout","time":1131.994911215,"data":"03:54:56 [dev4_N1_native_hla_amff_r1] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":1135.289038786,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1175.985017277,"data":"03:55:40 [dev4_N3_native_hla_r0] ep 00 loss 2.475 val-mF1 0.3019 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":1227.107364286,"data":"03:56:31 [dev4_N1_native_hla_amff_r1] ep 00 loss 2.454 val-mF1 0.3022 146 img/s 91s\n"}
+,{"stream_name":"stdout","time":1251.781297984,"data":"03:56:55 [dev4_N3_native_hla_r0] ep 01 loss 1.796 val-mF1 0.4163 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1316.861853131,"data":"03:58:01 [dev4_N1_native_hla_amff_r1] ep 01 loss 1.780 val-mF1 0.4382 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":1327.577802672,"data":"03:58:11 [dev4_N3_native_hla_r0] ep 02 loss 1.410 val-mF1 0.4766 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1403.315855058,"data":"03:59:27 [dev4_N3_native_hla_r0] ep 03 loss 1.104 val-mF1 0.5314 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1406.479823586,"data":"03:59:30 [dev4_N1_native_hla_amff_r1] ep 02 loss 1.391 val-mF1 0.5094 149 img/s 90s\n"}
+,{"stream_name":"stdout","time":1479.047422023,"data":"04:00:43 [dev4_N3_native_hla_r0] ep 04 loss 0.846 val-mF1 0.5800 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1495.98396812,"data":"04:01:00 [dev4_N1_native_hla_amff_r1] ep 03 loss 1.088 val-mF1 0.5468 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":1554.763802843,"data":"04:01:58 [dev4_N3_native_hla_r0] ep 05 loss 0.630 val-mF1 0.6142 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1585.461061187,"data":"04:02:29 [dev4_N1_native_hla_amff_r1] ep 04 loss 0.837 val-mF1 0.5823 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":1630.487716682,"data":"04:03:14 [dev4_N3_native_hla_r0] ep 06 loss 0.446 val-mF1 0.6402 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1674.948774376,"data":"04:03:59 [dev4_N1_native_hla_amff_r1] ep 05 loss 0.640 val-mF1 0.6169 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":1706.199161121,"data":"04:04:30 [dev4_N3_native_hla_r0] ep 07 loss 0.313 val-mF1 0.6468 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1764.425218174,"data":"04:05:28 [dev4_N1_native_hla_amff_r1] ep 06 loss 0.452 val-mF1 0.6455 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":1781.923154421,"data":"04:05:46 [dev4_N3_native_hla_r0] ep 08 loss 0.228 val-mF1 0.6720 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1853.834117103,"data":"04:06:58 [dev4_N1_native_hla_amff_r1] ep 07 loss 0.305 val-mF1 0.6448 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":1857.638230327,"data":"04:07:01 [dev4_N3_native_hla_r0] ep 09 loss 0.162 val-mF1 0.6709 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1933.302902159,"data":"04:08:17 [dev4_N3_native_hla_r0] ep 10 loss 0.133 val-mF1 0.6769 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":1943.23702339,"data":"04:08:27 [dev4_N1_native_hla_amff_r1] ep 08 loss 0.219 val-mF1 0.6773 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":2009.012832933,"data":"04:09:33 [dev4_N3_native_hla_r0] ep 11 loss 0.123 val-mF1 0.6765 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":2009.049041045,"data":"04:09:33 [dev4_N3_native_hla_r0] best inner-val macro-F1 0.6769 (15.2 min)\n"}
+,{"stream_name":"stdout","time":2013.169103188,"data":"04:09:37 [dev4_N2_native_hla_amff_attnpool_r1] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":2016.473703449,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2032.752284793,"data":"04:09:56 [dev4_N1_native_hla_amff_r1] ep 09 loss 0.166 val-mF1 0.6785 149 img/s 89s\n"}
+,{"stream_name":"stdout","time":2105.464381845,"data":"04:11:09 [dev4_N2_native_hla_amff_attnpool_r1] ep 00 loss 2.458 val-mF1 0.3114 151 img/s 88s\n"}
+,{"stream_name":"stdout","time":2122.86504454,"data":"04:11:27 [dev4_N1_native_hla_amff_r1] ep 10 loss 0.129 val-mF1 0.6867 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":2192.261989178,"data":"04:12:36 [dev4_N2_native_hla_amff_attnpool_r1] ep 01 loss 1.781 val-mF1 0.4485 153 img/s 87s\n"}
+,{"stream_name":"stdout","time":2212.601404726,"data":"04:12:56 [dev4_N1_native_hla_amff_r1] ep 11 loss 0.117 val-mF1 0.6872 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":2212.698728399,"data":"04:12:56 [dev4_N1_native_hla_amff_r1] best inner-val macro-F1 0.6872 (17.9 min)\n"}
+,{"stream_name":"stdout","time":2216.721476531,"data":"04:13:00 [dev4_N3_native_hla_r1] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":2220.523669309,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2279.068488526,"data":"04:14:03 [dev4_N2_native_hla_amff_attnpool_r1] ep 02 loss 1.381 val-mF1 0.5261 153 img/s 87s\n"}
+,{"stream_name":"stdout","time":2299.888164171,"data":"04:14:24 [dev4_N3_native_hla_r1] ep 00 loss 2.481 val-mF1 0.2989 168 img/s 79s\n"}
+,{"stream_name":"stdout","time":2365.635336512,"data":"04:15:29 [dev4_N2_native_hla_amff_attnpool_r1] ep 03 loss 1.091 val-mF1 0.5455 154 img/s 87s\n"}
+,{"stream_name":"stdout","time":2378.318267101,"data":"04:15:42 [dev4_N3_native_hla_r1] ep 01 loss 1.803 val-mF1 0.4383 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2452.176171766,"data":"04:16:56 [dev4_N2_native_hla_amff_attnpool_r1] ep 04 loss 0.833 val-mF1 0.5765 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":2456.775154888,"data":"04:17:00 [dev4_N3_native_hla_r1] ep 02 loss 1.412 val-mF1 0.4987 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2535.204239271,"data":"04:18:19 [dev4_N3_native_hla_r1] ep 03 loss 1.109 val-mF1 0.5531 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2538.722875598,"data":"04:18:22 [dev4_N2_native_hla_amff_attnpool_r1] ep 05 loss 0.638 val-mF1 0.6305 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":2613.678683834,"data":"04:19:37 [dev4_N3_native_hla_r1] ep 04 loss 0.852 val-mF1 0.5769 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2625.23378692,"data":"04:19:49 [dev4_N2_native_hla_amff_attnpool_r1] ep 06 loss 0.442 val-mF1 0.6251 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":2692.088211227,"data":"04:20:56 [dev4_N3_native_hla_r1] ep 05 loss 0.650 val-mF1 0.6301 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2711.712075787,"data":"04:21:15 [dev4_N2_native_hla_amff_attnpool_r1] ep 07 loss 0.307 val-mF1 0.6558 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":2770.54559064,"data":"04:22:14 [dev4_N3_native_hla_r1] ep 06 loss 0.453 val-mF1 0.6470 170 img/s 78s\n"}
+,{"stream_name":"stdout","time":2798.214180243,"data":"04:22:42 [dev4_N2_native_hla_amff_attnpool_r1] ep 08 loss 0.217 val-mF1 0.6618 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":2849.121141045,"data":"04:23:33 [dev4_N3_native_hla_r1] ep 07 loss 0.323 val-mF1 0.6557 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":2884.809162004,"data":"04:24:09 [dev4_N2_native_hla_amff_attnpool_r1] ep 09 loss 0.163 val-mF1 0.6616 154 img/s 87s\n"}
+,{"stream_name":"stdout","time":2927.767907392,"data":"04:24:51 [dev4_N3_native_hla_r1] ep 08 loss 0.224 val-mF1 0.6743 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":2971.444220257,"data":"04:25:35 [dev4_N2_native_hla_amff_attnpool_r1] ep 10 loss 0.130 val-mF1 0.6623 153 img/s 87s\n"}
+,{"stream_name":"stdout","time":3006.349524873,"data":"04:26:10 [dev4_N3_native_hla_r1] ep 09 loss 0.173 val-mF1 0.6930 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":3058.025434447,"data":"04:27:02 [dev4_N2_native_hla_amff_attnpool_r1] ep 11 loss 0.118 val-mF1 0.6693 154 img/s 87s\n"}
+,{"stream_name":"stdout","time":3058.120090581,"data":"04:27:02 [dev4_N2_native_hla_amff_attnpool_r1] best inner-val macro-F1 0.6693 (17.3 min)\n"}
+,{"stream_name":"stdout","time":3062.339780345,"data":"04:27:06 [dev4_N1_native_hla_amff_r2] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":3065.646215003,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3084.998557357,"data":"04:27:29 [dev4_N3_native_hla_r1] ep 10 loss 0.133 val-mF1 0.6930 169 img/s 79s\n"}
+,{"stream_name":"stdout","time":3154.344272633,"data":"04:28:38 [dev4_N1_native_hla_amff_r2] ep 00 loss 2.464 val-mF1 0.3367 151 img/s 88s\n"}
+,{"stream_name":"stdout","time":3164.16341438,"data":"04:28:48 [dev4_N3_native_hla_r1] ep 11 loss 0.123 val-mF1 0.6900 168 img/s 79s\n"}
+,{"stream_name":"stdout","time":3164.200148364,"data":"04:28:48 [dev4_N3_native_hla_r1] best inner-val macro-F1 0.6930 (15.7 min)\n"}
+,{"stream_name":"stdout","time":3168.343028988,"data":"04:28:52 [dev4_N2_native_hla_amff_attnpool_r2] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":3171.743617095,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3240.82095916,"data":"04:30:05 [dev4_N1_native_hla_amff_r2] ep 01 loss 1.781 val-mF1 0.4023 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3263.705378823,"data":"04:30:27 [dev4_N2_native_hla_amff_attnpool_r2] ep 00 loss 2.466 val-mF1 0.3297 146 img/s 91s\n"}
+,{"stream_name":"stdout","time":3327.347429696,"data":"04:31:31 [dev4_N1_native_hla_amff_r2] ep 02 loss 1.411 val-mF1 0.4996 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3353.715281977,"data":"04:31:57 [dev4_N2_native_hla_amff_attnpool_r2] ep 01 loss 1.777 val-mF1 0.4208 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3413.658969747,"data":"04:32:57 [dev4_N1_native_hla_amff_r2] ep 03 loss 1.105 val-mF1 0.5258 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3443.646113247,"data":"04:33:27 [dev4_N2_native_hla_amff_attnpool_r2] ep 02 loss 1.393 val-mF1 0.4954 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3500.170667164,"data":"04:34:24 [dev4_N1_native_hla_amff_r2] ep 04 loss 0.855 val-mF1 0.6066 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3533.777359237,"data":"04:34:57 [dev4_N2_native_hla_amff_attnpool_r2] ep 03 loss 1.089 val-mF1 0.5257 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3586.693543036,"data":"04:35:50 [dev4_N1_native_hla_amff_r2] ep 05 loss 0.631 val-mF1 0.5967 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3623.831661088,"data":"04:36:28 [dev4_N2_native_hla_amff_attnpool_r2] ep 04 loss 0.842 val-mF1 0.5925 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3673.056563516,"data":"04:37:17 [dev4_N1_native_hla_amff_r2] ep 06 loss 0.455 val-mF1 0.6402 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3713.838862755,"data":"04:37:58 [dev4_N2_native_hla_amff_attnpool_r2] ep 05 loss 0.624 val-mF1 0.6243 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3759.357949188,"data":"04:38:43 [dev4_N1_native_hla_amff_r2] ep 07 loss 0.332 val-mF1 0.6555 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3803.69454835,"data":"04:39:27 [dev4_N2_native_hla_amff_attnpool_r2] ep 06 loss 0.449 val-mF1 0.6417 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3845.628980748,"data":"04:40:09 [dev4_N1_native_hla_amff_r2] ep 08 loss 0.220 val-mF1 0.6702 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3893.529544931,"data":"04:40:57 [dev4_N2_native_hla_amff_attnpool_r2] ep 07 loss 0.324 val-mF1 0.6518 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":3931.857881986,"data":"04:41:36 [dev4_N1_native_hla_amff_r2] ep 09 loss 0.160 val-mF1 0.6613 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":3983.325370658,"data":"04:42:27 [dev4_N2_native_hla_amff_attnpool_r2] ep 08 loss 0.220 val-mF1 0.6718 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":4018.01361829,"data":"04:43:02 [dev4_N1_native_hla_amff_r2] ep 10 loss 0.134 val-mF1 0.6729 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":4073.056352404,"data":"04:43:57 [dev4_N2_native_hla_amff_attnpool_r2] ep 09 loss 0.159 val-mF1 0.6875 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":4104.237310996,"data":"04:44:28 [dev4_N1_native_hla_amff_r2] ep 11 loss 0.124 val-mF1 0.6696 154 img/s 86s\n"}
+,{"stream_name":"stdout","time":4104.275957294,"data":"04:44:28 [dev4_N1_native_hla_amff_r2] best inner-val macro-F1 0.6729 (17.3 min)\n"}
+,{"stream_name":"stdout","time":4108.205225217,"data":"04:44:32 [dev4_N3_native_hla_r2] train 12777 inner-val 1416 test 3546  lr 0.00015\n"}
+,{"stream_name":"stderr","time":4112.070289348,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":4163.333966249,"data":"04:45:27 [dev4_N2_native_hla_amff_attnpool_r2] ep 10 loss 0.127 val-mF1 0.6929 147 img/s 90s\n"}
+,{"stream_name":"stdout","time":4189.01723788,"data":"04:45:53 [dev4_N3_native_hla_r2] ep 00 loss 2.461 val-mF1 0.3139 173 img/s 77s\n"}
+,{"stream_name":"stdout","time":4253.510279608,"data":"04:46:57 [dev4_N2_native_hla_amff_attnpool_r2] ep 11 loss 0.119 val-mF1 0.6922 148 img/s 90s\n"}
+,{"stream_name":"stdout","time":4253.55009607,"data":"04:46:57 [dev4_N2_native_hla_amff_attnpool_r2] best inner-val macro-F1 0.6929 (18.0 min)\n"}
+,{"stream_name":"stdout","time":4264.876367082,"data":"04:47:09 [dev4_N3_native_hla_r2] ep 01 loss 1.793 val-mF1 0.4390 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4340.595872381,"data":"04:48:24 [dev4_N3_native_hla_r2] ep 02 loss 1.411 val-mF1 0.4844 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4416.299505649,"data":"04:49:40 [dev4_N3_native_hla_r2] ep 03 loss 1.116 val-mF1 0.5206 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4492.042279054,"data":"04:50:56 [dev4_N3_native_hla_r2] ep 04 loss 0.858 val-mF1 0.5773 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4567.722174192,"data":"04:52:11 [dev4_N3_native_hla_r2] ep 05 loss 0.617 val-mF1 0.5969 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4643.425930093,"data":"04:53:27 [dev4_N3_native_hla_r2] ep 06 loss 0.461 val-mF1 0.6358 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4719.143193452,"data":"04:54:43 [dev4_N3_native_hla_r2] ep 07 loss 0.334 val-mF1 0.6483 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4794.848763107,"data":"04:55:59 [dev4_N3_native_hla_r2] ep 08 loss 0.237 val-mF1 0.6620 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4870.534876349,"data":"04:57:14 [dev4_N3_native_hla_r2] ep 09 loss 0.170 val-mF1 0.6765 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":4946.237603747,"data":"04:58:30 [dev4_N3_native_hla_r2] ep 10 loss 0.141 val-mF1 0.6845 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":5021.978507706,"data":"04:59:46 [dev4_N3_native_hla_r2] ep 11 loss 0.128 val-mF1 0.6818 176 img/s 76s\n"}
+,{"stream_name":"stdout","time":5022.01468537,"data":"04:59:46 [dev4_N3_native_hla_r2] best inner-val macro-F1 0.6845 (15.2 min)\n"}
+,{"stream_name":"stdout","time":5023.353231107,"data":"04:59:47 all done in 83.3 min; failed: []\n"}
+,{"stream_name":"stderr","time":5026.034748939,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5026.034795427,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5026.304297169,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5026.304326944,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5027.174588838,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5028.517351077,"data":"[NbConvertApp] Writing 534421 bytes to __results__.html\n"}
+]

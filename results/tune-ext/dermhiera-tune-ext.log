@@ -1,0 +1,151 @@
+[{"stream_name":"stdout","time":2.782901424,"data":"04:51:26 data dir: /kaggle/input/notebooks/ahasanulhaquedidar/dermhiera-data\n"}
+,{"stream_name":"stdout","time":18.937308764,"data":"04:51:42 cache pre-read in 16s\n"}
+,{"stream_name":"stdout","time":25.877049836,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":25.877086291,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":25.877091231,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":25.882808102,"data":"04:51:49 9 jobs on 2 worker(s)\n"}
+,{"stream_name":"stdout","time":29.713397999,"data":"04:51:53 [tune_dermhiera_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stdout","time":29.713426927,"data":"04:51:53 [tune_vgg19_lr1.67e-05] train 12779 inner-val 1436 test 3524  lr 1.67e-05\n"}
+,{"stream_name":"stderr","time":43.018374387,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.443776407,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":129.012144772,"data":"04:53:32 [tune_dermhiera_lr0.00135] ep 00 loss 3.988 val-mF1 0.2349 157 img/s 84s\n"}
+,{"stream_name":"stdout","time":151.891012672,"data":"04:53:55 [tune_vgg19_lr1.67e-05] ep 00 loss 2.726 val-mF1 0.2426 132 img/s 100s\n"}
+,{"stream_name":"stdout","time":205.082659882,"data":"04:54:48 [tune_dermhiera_lr0.00135] ep 01 loss 3.461 val-mF1 0.3371 175 img/s 76s\n"}
+,{"stream_name":"stdout","time":258.045535816,"data":"04:55:41 [tune_vgg19_lr1.67e-05] ep 01 loss 2.118 val-mF1 0.3305 126 img/s 105s\n"}
+,{"stream_name":"stdout","time":280.520736756,"data":"04:56:03 [tune_dermhiera_lr0.00135] ep 02 loss 3.144 val-mF1 0.3625 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":355.878503929,"data":"04:57:19 [tune_dermhiera_lr0.00135] ep 03 loss 2.869 val-mF1 0.4418 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":368.128485999,"data":"04:57:31 [tune_vgg19_lr1.67e-05] ep 02 loss 1.801 val-mF1 0.3782 121 img/s 109s\n"}
+,{"stream_name":"stdout","time":431.341361176,"data":"04:58:34 [tune_dermhiera_lr0.00135] ep 04 loss 2.598 val-mF1 0.4644 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":479.009368818,"data":"04:59:22 [tune_vgg19_lr1.67e-05] ep 03 loss 1.553 val-mF1 0.4326 120 img/s 110s\n"}
+,{"stream_name":"stdout","time":506.814574708,"data":"04:59:50 [tune_dermhiera_lr0.00135] ep 05 loss 2.244 val-mF1 0.4979 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":582.262153956,"data":"05:01:05 [tune_dermhiera_lr0.00135] ep 06 loss 1.856 val-mF1 0.5529 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":591.338953957,"data":"05:01:14 [tune_vgg19_lr1.67e-05] ep 04 loss 1.319 val-mF1 0.4532 119 img/s 112s\n"}
+,{"stream_name":"stdout","time":657.693699908,"data":"05:02:21 [tune_dermhiera_lr0.00135] ep 07 loss 1.460 val-mF1 0.5744 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":704.16331733,"data":"05:03:07 [tune_vgg19_lr1.67e-05] ep 05 loss 1.107 val-mF1 0.4926 118 img/s 112s\n"}
+,{"stream_name":"stdout","time":733.165932706,"data":"05:03:36 [tune_dermhiera_lr0.00135] ep 08 loss 1.059 val-mF1 0.6230 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":808.607892213,"data":"05:04:51 [tune_dermhiera_lr0.00135] ep 09 loss 0.768 val-mF1 0.6420 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":817.412777989,"data":"05:05:00 [tune_vgg19_lr1.67e-05] ep 06 loss 0.935 val-mF1 0.4839 118 img/s 113s\n"}
+,{"stream_name":"stdout","time":884.060405307,"data":"05:06:07 [tune_dermhiera_lr0.00135] ep 10 loss 0.602 val-mF1 0.6388 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":929.927183544,"data":"05:06:53 [tune_vgg19_lr1.67e-05] ep 07 loss 0.777 val-mF1 0.5105 118 img/s 113s\n"}
+,{"stream_name":"stdout","time":959.445524296,"data":"05:07:22 [tune_dermhiera_lr0.00135] ep 11 loss 0.523 val-mF1 0.6397 176 img/s 75s\n"}
+,{"stream_name":"stdout","time":959.485406508,"data":"05:07:22 [tune_dermhiera_lr0.00135] best inner-val macro-F1 0.6420 (15.2 min)\n"}
+,{"stream_name":"stdout","time":968.282904462,"data":"05:07:31 [tune_convnextt_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":973.807719407,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1040.89820263,"data":"05:08:44 [tune_convnextt_lr0.00135] ep 00 loss 2.398 val-mF1 0.2779 198 img/s 67s\n"}
+,{"stream_name":"stdout","time":1042.995488705,"data":"05:08:46 [tune_vgg19_lr1.67e-05] ep 08 loss 0.681 val-mF1 0.5119 118 img/s 112s\n"}
+,{"stream_name":"stdout","time":1103.979179012,"data":"05:09:47 [tune_convnextt_lr0.00135] ep 01 loss 1.953 val-mF1 0.4354 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1155.738407167,"data":"05:10:39 [tune_vgg19_lr1.67e-05] ep 09 loss 0.581 val-mF1 0.5062 118 img/s 112s\n"}
+,{"stream_name":"stdout","time":1166.974418101,"data":"05:10:50 [tune_convnextt_lr0.00135] ep 02 loss 1.640 val-mF1 0.4211 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1229.855031767,"data":"05:11:53 [tune_convnextt_lr0.00135] ep 03 loss 1.372 val-mF1 0.5015 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1266.713306516,"data":"05:12:30 [tune_vgg19_lr1.67e-05] ep 10 loss 0.519 val-mF1 0.5059 119 img/s 111s\n"}
+,{"stream_name":"stdout","time":1292.790218415,"data":"05:12:56 [tune_convnextt_lr0.00135] ep 04 loss 1.085 val-mF1 0.5437 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1355.716064822,"data":"05:13:59 [tune_convnextt_lr0.00135] ep 05 loss 0.786 val-mF1 0.5505 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1377.242078835,"data":"05:14:20 [tune_vgg19_lr1.67e-05] ep 11 loss 0.514 val-mF1 0.5131 120 img/s 111s\n"}
+,{"stream_name":"stdout","time":1378.19439049,"data":"05:14:21 [tune_vgg19_lr1.67e-05] best inner-val macro-F1 0.5131 (22.1 min)\n"}
+,{"stream_name":"stdout","time":1382.678729784,"data":"05:14:26 [tune_effb3_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":1386.22917592,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":1393.065786815,"data":"/kaggle/src/script.py:513: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":1393.065848439,"data":"  scaler.step(opt); scaler.update(); sched.step()\n"}
+,{"stream_name":"stdout","time":1418.647383486,"data":"05:15:01 [tune_convnextt_lr0.00135] ep 06 loss 0.513 val-mF1 0.6126 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1451.393104922,"data":"05:15:34 [tune_effb3_lr0.00135] ep 00 loss 2.536 val-mF1 0.3477 206 img/s 64s\n"}
+,{"stream_name":"stdout","time":1481.591465047,"data":"05:16:04 [tune_convnextt_lr0.00135] ep 07 loss 0.270 val-mF1 0.6173 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1510.264523434,"data":"05:16:33 [tune_effb3_lr0.00135] ep 01 loss 1.826 val-mF1 0.4329 224 img/s 59s\n"}
+,{"stream_name":"stdout","time":1544.51954302,"data":"05:17:07 [tune_convnextt_lr0.00135] ep 08 loss 0.127 val-mF1 0.6587 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1569.21268451,"data":"05:17:32 [tune_effb3_lr0.00135] ep 02 loss 1.445 val-mF1 0.4881 224 img/s 59s\n"}
+,{"stream_name":"stdout","time":1607.469814195,"data":"05:18:10 [tune_convnextt_lr0.00135] ep 09 loss 0.063 val-mF1 0.6683 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1628.276446076,"data":"05:18:31 [tune_effb3_lr0.00135] ep 03 loss 1.159 val-mF1 0.5115 224 img/s 59s\n"}
+,{"stream_name":"stdout","time":1670.408449801,"data":"05:19:13 [tune_convnextt_lr0.00135] ep 10 loss 0.036 val-mF1 0.6727 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1688.331320295,"data":"05:19:31 [tune_effb3_lr0.00135] ep 04 loss 0.882 val-mF1 0.5656 220 img/s 60s\n"}
+,{"stream_name":"stdout","time":1733.335845832,"data":"05:20:16 [tune_convnextt_lr0.00135] ep 11 loss 0.030 val-mF1 0.6761 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1733.423675224,"data":"05:20:16 [tune_convnextt_lr0.00135] best inner-val macro-F1 0.6761 (12.7 min)\n"}
+,{"stream_name":"stdout","time":1737.753623232,"data":"05:20:21 [tune_xception_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stdout","time":1749.141947196,"data":"05:20:32 [tune_effb3_lr0.00135] ep 05 loss 0.613 val-mF1 0.5789 217 img/s 61s\n"}
+,{"stream_name":"stdout","time":1808.397178874,"data":"Downloading: \"https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-cadene/xception-43020ad28.pth\" to /root/.cache/torch/hub/checkpoints/xception-43020ad28.pth\n"}
+,{"stream_name":"stdout","time":1808.397225765,"data":"05:21:31 [tune_xception_lr0.00135] ep 00 loss 2.400 val-mF1 0.2570 200 img/s 66s\n"}
+,{"stream_name":"stdout","time":1809.57295905,"data":"05:21:32 [tune_effb3_lr0.00135] ep 06 loss 0.400 val-mF1 0.6045 218 img/s 60s\n"}
+,{"stream_name":"stdout","time":1869.434375381,"data":"05:22:32 [tune_effb3_lr0.00135] ep 07 loss 0.217 val-mF1 0.6352 221 img/s 60s\n"}
+,{"stream_name":"stdout","time":1871.555596441,"data":"05:22:34 [tune_xception_lr0.00135] ep 01 loss 2.019 val-mF1 0.3522 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":1929.08088703,"data":"05:23:32 [tune_effb3_lr0.00135] ep 08 loss 0.117 val-mF1 0.6420 221 img/s 60s\n"}
+,{"stream_name":"stdout","time":1935.019912212,"data":"05:23:38 [tune_xception_lr0.00135] ep 02 loss 1.778 val-mF1 0.3819 210 img/s 63s\n"}
+,{"stream_name":"stdout","time":1988.694173673,"data":"05:24:32 [tune_effb3_lr0.00135] ep 09 loss 0.058 val-mF1 0.6444 221 img/s 60s\n"}
+,{"stream_name":"stdout","time":1997.991725429,"data":"05:24:41 [tune_xception_lr0.00135] ep 03 loss 1.567 val-mF1 0.4397 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2048.260509043,"data":"05:25:31 [tune_effb3_lr0.00135] ep 10 loss 0.037 val-mF1 0.6554 222 img/s 60s\n"}
+,{"stream_name":"stdout","time":2060.96184855,"data":"05:25:44 [tune_xception_lr0.00135] ep 04 loss 1.364 val-mF1 0.4932 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2107.66613544,"data":"05:26:31 [tune_effb3_lr0.00135] ep 11 loss 0.031 val-mF1 0.6538 222 img/s 59s\n"}
+,{"stream_name":"stdout","time":2107.700011372,"data":"05:26:31 [tune_effb3_lr0.00135] best inner-val macro-F1 0.6554 (12.0 min)\n"}
+,{"stream_name":"stdout","time":2112.205625015,"data":"05:26:35 [tune_densenet121_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":2115.806085175,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2124.029051725,"data":"05:26:47 [tune_xception_lr0.00135] ep 05 loss 1.156 val-mF1 0.5191 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2182.89761169,"data":"05:27:46 [tune_densenet121_lr0.00135] ep 00 loss 2.430 val-mF1 0.1779 204 img/s 65s\n"}
+,{"stream_name":"stdout","time":2187.316103949,"data":"05:27:50 [tune_xception_lr0.00135] ep 06 loss 0.925 val-mF1 0.5638 210 img/s 63s\n"}
+,{"stream_name":"stdout","time":2246.576871175,"data":"05:28:49 [tune_densenet121_lr0.00135] ep 01 loss 2.176 val-mF1 0.2829 209 img/s 64s\n"}
+,{"stream_name":"stdout","time":2250.72472599,"data":"05:28:54 [tune_xception_lr0.00135] ep 07 loss 0.686 val-mF1 0.5748 210 img/s 63s\n"}
+,{"stream_name":"stdout","time":2310.436075839,"data":"05:29:53 [tune_densenet121_lr0.00135] ep 02 loss 1.986 val-mF1 0.3177 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2314.127883481,"data":"05:29:57 [tune_xception_lr0.00135] ep 08 loss 0.476 val-mF1 0.6114 210 img/s 63s\n"}
+,{"stream_name":"stdout","time":2374.31894057,"data":"05:30:57 [tune_densenet121_lr0.00135] ep 03 loss 1.828 val-mF1 0.3650 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2377.323487919,"data":"05:31:00 [tune_xception_lr0.00135] ep 09 loss 0.313 val-mF1 0.6360 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2438.125319374,"data":"05:32:01 [tune_densenet121_lr0.00135] ep 04 loss 1.672 val-mF1 0.4384 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2440.337095701,"data":"05:32:03 [tune_xception_lr0.00135] ep 10 loss 0.230 val-mF1 0.6549 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2502.063522116,"data":"05:33:05 [tune_densenet121_lr0.00135] ep 05 loss 1.505 val-mF1 0.4594 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2503.336387222,"data":"05:33:06 [tune_xception_lr0.00135] ep 11 loss 0.196 val-mF1 0.6415 211 img/s 63s\n"}
+,{"stream_name":"stdout","time":2503.370528905,"data":"05:33:06 [tune_xception_lr0.00135] best inner-val macro-F1 0.6549 (12.7 min)\n"}
+,{"stream_name":"stdout","time":2507.629367108,"data":"05:33:10 [tune_resnet50_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":2511.845879365,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2561.625056325,"data":"05:34:04 [tune_resnet50_lr0.00135] ep 00 loss 2.440 val-mF1 0.2423 278 img/s 48s\n"}
+,{"stream_name":"stdout","time":2566.062266236,"data":"05:34:09 [tune_densenet121_lr0.00135] ep 06 loss 1.320 val-mF1 0.5009 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2607.158204349,"data":"05:34:50 [tune_resnet50_lr0.00135] ep 01 loss 2.056 val-mF1 0.2995 293 img/s 45s\n"}
+,{"stream_name":"stdout","time":2629.797448508,"data":"05:35:13 [tune_densenet121_lr0.00135] ep 07 loss 1.113 val-mF1 0.5224 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2653.047389261,"data":"05:35:36 [tune_resnet50_lr0.00135] ep 02 loss 1.851 val-mF1 0.3797 291 img/s 46s\n"}
+,{"stream_name":"stdout","time":2693.669235279,"data":"05:36:17 [tune_densenet121_lr0.00135] ep 08 loss 0.899 val-mF1 0.5630 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2698.947613006,"data":"05:36:22 [tune_resnet50_lr0.00135] ep 03 loss 1.663 val-mF1 0.3892 290 img/s 46s\n"}
+,{"stream_name":"stdout","time":2744.623422203,"data":"05:37:07 [tune_resnet50_lr0.00135] ep 04 loss 1.490 val-mF1 0.4574 292 img/s 46s\n"}
+,{"stream_name":"stdout","time":2757.51580044,"data":"05:37:20 [tune_densenet121_lr0.00135] ep 09 loss 0.699 val-mF1 0.6033 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2790.462631585,"data":"05:37:53 [tune_resnet50_lr0.00135] ep 05 loss 1.296 val-mF1 0.4840 291 img/s 46s\n"}
+,{"stream_name":"stdout","time":2821.463505189,"data":"05:38:24 [tune_densenet121_lr0.00135] ep 10 loss 0.559 val-mF1 0.6040 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2836.395678549,"data":"05:38:39 [tune_resnet50_lr0.00135] ep 06 loss 1.088 val-mF1 0.5312 290 img/s 46s\n"}
+,{"stream_name":"stdout","time":2882.291995263,"data":"05:39:25 [tune_resnet50_lr0.00135] ep 07 loss 0.880 val-mF1 0.5781 290 img/s 46s\n"}
+,{"stream_name":"stdout","time":2885.300169516,"data":"05:39:28 [tune_densenet121_lr0.00135] ep 11 loss 0.503 val-mF1 0.6099 208 img/s 64s\n"}
+,{"stream_name":"stdout","time":2885.373814053,"data":"05:39:28 [tune_densenet121_lr0.00135] best inner-val macro-F1 0.6099 (12.8 min)\n"}
+,{"stream_name":"stdout","time":2889.844458149,"data":"05:39:33 [tune_inceptionv3_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":2893.390035608,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":2928.211234917,"data":"05:40:11 [tune_resnet50_lr0.00135] ep 08 loss 0.667 val-mF1 0.5912 290 img/s 46s\n"}
+,{"stream_name":"stdout","time":2933.924195208,"data":"05:40:17 [tune_inceptionv3_lr0.00135] ep 00 loss 2.741 val-mF1 0.1097 344 img/s 39s\n"}
+,{"stream_name":"stdout","time":2971.342215915,"data":"05:40:54 [tune_inceptionv3_lr0.00135] ep 01 loss 2.355 val-mF1 0.2467 355 img/s 37s\n"}
+,{"stream_name":"stdout","time":2974.126474039,"data":"05:40:57 [tune_resnet50_lr0.00135] ep 09 loss 0.498 val-mF1 0.6200 290 img/s 46s\n"}
+,{"stream_name":"stdout","time":3009.071191145,"data":"05:41:32 [tune_inceptionv3_lr0.00135] ep 02 loss 2.169 val-mF1 0.2262 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3020.233162347,"data":"05:41:43 [tune_resnet50_lr0.00135] ep 10 loss 0.364 val-mF1 0.6234 289 img/s 46s\n"}
+,{"stream_name":"stdout","time":3046.640581926,"data":"05:42:09 [tune_inceptionv3_lr0.00135] ep 03 loss 2.026 val-mF1 0.3241 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3066.360921387,"data":"05:42:29 [tune_resnet50_lr0.00135] ep 11 loss 0.316 val-mF1 0.6301 289 img/s 46s\n"}
+,{"stream_name":"stdout","time":3066.444860681,"data":"05:42:29 [tune_resnet50_lr0.00135] best inner-val macro-F1 0.6301 (9.2 min)\n"}
+,{"stream_name":"stdout","time":3071.015645311,"data":"05:42:34 [tune_mobilenetv3l_lr0.00135] train 12779 inner-val 1436 test 3524  lr 0.00135\n"}
+,{"stream_name":"stderr","time":3074.174086055,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3084.318571831,"data":"05:42:47 [tune_inceptionv3_lr0.00135] ep 04 loss 1.861 val-mF1 0.3492 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3095.796596221,"data":"05:42:59 [tune_mobilenetv3l_lr0.00135] ep 00 loss 2.575 val-mF1 0.2985 635 img/s 21s\n"}
+,{"stream_name":"stdout","time":3114.754608266,"data":"05:43:18 [tune_mobilenetv3l_lr0.00135] ep 01 loss 1.921 val-mF1 0.4020 698 img/s 19s\n"}
+,{"stream_name":"stdout","time":3121.960275818,"data":"05:43:25 [tune_inceptionv3_lr0.00135] ep 05 loss 1.724 val-mF1 0.4033 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3133.51254026,"data":"05:43:36 [tune_mobilenetv3l_lr0.00135] ep 02 loss 1.545 val-mF1 0.4636 705 img/s 19s\n"}
+,{"stream_name":"stdout","time":3151.973621146,"data":"05:43:55 [tune_mobilenetv3l_lr0.00135] ep 03 loss 1.237 val-mF1 0.4785 716 img/s 18s\n"}
+,{"stream_name":"stdout","time":3159.612387316,"data":"05:44:02 [tune_inceptionv3_lr0.00135] ep 06 loss 1.561 val-mF1 0.4384 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3170.330820801,"data":"05:44:13 [tune_mobilenetv3l_lr0.00135] ep 04 loss 0.953 val-mF1 0.5330 720 img/s 18s\n"}
+,{"stream_name":"stdout","time":3188.758021257,"data":"05:44:32 [tune_mobilenetv3l_lr0.00135] ep 05 loss 0.675 val-mF1 0.5437 717 img/s 18s\n"}
+,{"stream_name":"stdout","time":3197.353670998,"data":"05:44:40 [tune_inceptionv3_lr0.00135] ep 07 loss 1.378 val-mF1 0.4825 352 img/s 38s\n"}
+,{"stream_name":"stdout","time":3207.345355973,"data":"05:44:50 [tune_mobilenetv3l_lr0.00135] ep 06 loss 0.441 val-mF1 0.5856 711 img/s 19s\n"}
+,{"stream_name":"stdout","time":3225.960665855,"data":"05:45:09 [tune_mobilenetv3l_lr0.00135] ep 07 loss 0.238 val-mF1 0.6022 710 img/s 19s\n"}
+,{"stream_name":"stdout","time":3234.999079083,"data":"05:45:18 [tune_inceptionv3_lr0.00135] ep 08 loss 1.185 val-mF1 0.5102 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3244.521016379,"data":"05:45:27 [tune_mobilenetv3l_lr0.00135] ep 08 loss 0.133 val-mF1 0.6243 712 img/s 19s\n"}
+,{"stream_name":"stdout","time":3262.992434263,"data":"05:45:46 [tune_mobilenetv3l_lr0.00135] ep 09 loss 0.079 val-mF1 0.6315 715 img/s 18s\n"}
+,{"stream_name":"stdout","time":3272.715690355,"data":"05:45:56 [tune_inceptionv3_lr0.00135] ep 09 loss 0.989 val-mF1 0.5301 352 img/s 38s\n"}
+,{"stream_name":"stdout","time":3281.462479181,"data":"05:46:04 [tune_mobilenetv3l_lr0.00135] ep 10 loss 0.052 val-mF1 0.6297 716 img/s 18s\n"}
+,{"stream_name":"stdout","time":3299.952444561,"data":"05:46:23 [tune_mobilenetv3l_lr0.00135] ep 11 loss 0.045 val-mF1 0.6304 714 img/s 18s\n"}
+,{"stream_name":"stdout","time":3299.974873109,"data":"05:46:23 [tune_mobilenetv3l_lr0.00135] best inner-val macro-F1 0.6315 (3.8 min)\n"}
+,{"stream_name":"stdout","time":3310.341540713,"data":"05:46:33 [tune_inceptionv3_lr0.00135] ep 10 loss 0.801 val-mF1 0.5366 353 img/s 38s\n"}
+,{"stream_name":"stdout","time":3348.097180224,"data":"05:47:11 [tune_inceptionv3_lr0.00135] ep 11 loss 0.712 val-mF1 0.5374 352 img/s 38s\n"}
+,{"stream_name":"stdout","time":3348.205940702,"data":"05:47:11 [tune_inceptionv3_lr0.00135] best inner-val macro-F1 0.5374 (7.5 min)\n"}
+,{"stream_name":"stdout","time":3349.650010389,"data":"05:47:12 all done in 55.4 min; failed: []\n"}
+,{"stream_name":"stderr","time":3352.460061347,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3352.460094384,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3352.731443426,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3352.731473546,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3353.576382086,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3354.799385498,"data":"[NbConvertApp] Writing 455201 bytes to __results__.html\n"}
+]
